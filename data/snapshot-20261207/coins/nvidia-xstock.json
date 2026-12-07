@@ -1,0 +1,32 @@
+{
+  "id": "nvidia-xstock",
+  "name": "NVIDIA xStock",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Tokenized Stocks",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Mantle Ecosystem",
+    "TON Ecosystem",
+    "Tron Ecosystem",
+    "X Layer Ecosystem",
+    "Hyperliquid Ecosystem",
+    "Ink Ecosystem",
+    "BackedFi xStocks Ecosystem"
+  ],
+  "platforms": {
+    "arbitrum-one": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "ethereum": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "binance-smart-chain": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "tron": "TNMR6r9Z4cL7eWNrNQ4e4sm2XPhhifexZU",
+    "ink": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "the-open-network": "EQCva-Of7acQdU_piADdlcbzsFtA-xJwZoctz8ZOXBdBoaB8",
+    "solana": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "mantle": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "x-layer": "0xc845b2894dbddd03858fd2d643b4ef725fe0849d",
+    "hyperliquid": "0x8e3a7531199e3f0d6e616a1f9edae9a3"
+  }
+}

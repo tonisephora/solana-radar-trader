@@ -1,0 +1,27 @@
+{
+  "id": "ignition-fbtc",
+  "name": "Function FBTC",
+  "categories": [
+    "Crypto-Backed Tokens",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Mantle Ecosystem",
+    "Base Ecosystem",
+    "Sonic Ecosystem",
+    "Plume Network Ecosystem",
+    "BOB Network Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "mantle": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "binance-smart-chain": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "arbitrum-one": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "plume-network": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "base": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "sonic": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "solana": "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF",
+    "bob-network": "0xc96de26018a54d51c097160568752c4e3bd6c364"
+  }
+}

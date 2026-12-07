@@ -1,0 +1,14 @@
+{
+  "id": "binance-staked-sol",
+  "name": "Binance Staked SOL",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Liquid Staked SOL",
+    "Liquid Staking"
+  ],
+  "platforms": {
+    "solana": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85"
+  }
+}

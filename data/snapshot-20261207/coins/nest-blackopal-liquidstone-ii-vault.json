@@ -1,0 +1,17 @@
+{
+  "id": "nest-blackopal-liquidstone-ii-vault",
+  "name": "Nest BlackOpal LiquidStone II Vault",
+  "categories": [
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Yield-Bearing Tokens",
+    "Plume Network Ecosystem",
+    "Nest Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x119dd7daff816f29d7ee47596ae5e4bdc4299165",
+    "solana": "GArhnnDj3GYhmQeApKVXaRv4TQFwhPcs3SNF6FXsTeXq",
+    "plume-network": "0x119dd7daff816f29d7ee47596ae5e4bdc4299165"
+  }
+}

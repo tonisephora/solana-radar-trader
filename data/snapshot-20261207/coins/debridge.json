@@ -1,0 +1,14 @@
+{
+  "id": "debridge",
+  "name": "deBridge",
+  "categories": [
+    "Solana Ecosystem",
+    "Bridge Governance Tokens",
+    "Cross-chain Communication",
+    "Intent",
+    "Governance"
+  ],
+  "platforms": {
+    "solana": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5"
+  }
+}

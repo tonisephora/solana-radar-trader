@@ -1,0 +1,13 @@
+{
+  "id": "jupiter-staked-sol",
+  "name": "Jupiter Staked SOL",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Liquid Staked SOL",
+    "Liquid Staking"
+  ],
+  "platforms": {
+    "solana": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v"
+  }
+}

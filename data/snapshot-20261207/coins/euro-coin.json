@@ -1,0 +1,34 @@
+{
+  "id": "euro-coin",
+  "name": "EURC",
+  "categories": [
+    "Stablecoins",
+    "EUR Stablecoin",
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Ethereum Ecosystem",
+    "Cronos Ecosystem",
+    "Optimism Ecosystem",
+    "Base Ecosystem",
+    "Stellar Ecosystem",
+    "World Chain Ecosystem",
+    "Ink Ecosystem",
+    "Plasma Ecosystem",
+    "Base Native",
+    "MiCA-Compliant Stablecoin",
+    "Arc Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+    "arc": "0xbef5f6d51cb62b58e6a8f77868681825c6fe21c1",
+    "world-chain": "0x1c60ba0a0ed1019e8eb035e6daf4155a5ce2380b",
+    "solana": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+    "base": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+    "cronos": "0xa6de01a2d62c6b5f3525d768f34d276652c554c8",
+    "optimistic-ethereum": "0xdcb612005417dc906ff72c87df732e5a90d49e11",
+    "avalanche": "0xc891eb4cbdeff6e073e859e987815ed1505c2acd",
+    "stellar": "EURC-GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+    "plasma": "0x3ee196e78d4d4248b849b8e1c7f44c5457fafd2c",
+    "ink": "0x7956db5b0e49d12cf9f1216bbb8f60e2d719a63f"
+  }
+}

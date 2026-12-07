@@ -1,0 +1,14 @@
+{
+  "id": "grass",
+  "name": "Grass",
+  "categories": [
+    "Artificial Intelligence (AI)",
+    "Solana Ecosystem",
+    "DePIN",
+    "Polychain Capital Portfolio",
+    "Binance Alpha Spotlight"
+  ],
+  "platforms": {
+    "solana": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
+  }
+}

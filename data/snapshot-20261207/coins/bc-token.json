@@ -1,0 +1,11 @@
+{
+  "id": "bc-token",
+  "name": "BCGame Coin",
+  "categories": [
+    "Gambling (GambleFi)",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin"
+  }
+}

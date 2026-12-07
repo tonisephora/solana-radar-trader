@@ -1,0 +1,17 @@
+{
+  "id": "hastra-prime",
+  "name": "Hastra PRIME",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Tempo Ecosystem"
+  ],
+  "platforms": {
+    "solana": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+    "ethereum": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
+    "tempo": "0x20c00000000000000000000058d0b8b2cfdb358c",
+    "base": "0x91cea5ee73eed4fa2bede28c1f86128d725e523c"
+  }
+}

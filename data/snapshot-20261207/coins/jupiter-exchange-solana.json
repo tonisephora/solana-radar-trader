@@ -1,0 +1,21 @@
+{
+  "id": "jupiter-exchange-solana",
+  "name": "Jupiter",
+  "categories": [
+    "Decentralized Exchange (DEX)",
+    "Exchange-based Tokens",
+    "Decentralized Finance (DeFi)",
+    "Perpetuals",
+    "Solana Ecosystem",
+    "Launchpad",
+    "GMCI DeFi Index",
+    "Dex Aggregator",
+    "GMCI Index",
+    "Made in USA",
+    "Unichain Ecosystem"
+  ],
+  "platforms": {
+    "solana": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "unichain": "0xbe51a5e8fa434f09663e8fb4cce79d0b2381afad"
+  }
+}

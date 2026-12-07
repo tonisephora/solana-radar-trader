@@ -1,0 +1,26 @@
+{
+  "id": "global-dollar",
+  "name": "Global Dollar",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Mantle Ecosystem",
+    "X Layer Ecosystem",
+    "Fiat-backed Stablecoin",
+    "Ink Ecosystem",
+    "Paxos Ecosystem",
+    "Robinhood Ecosystem"
+  ],
+  "platforms": {
+    "solana": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+    "ink": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+    "ethereum": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
+    "x-layer": "0x4ae46a509f6b1d9056937ba4500cb143933d2dc8",
+    "robinhood": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+    "mantle": "0x063c1d1ef6e9099ce3e8e9ad5c6173d12c49c086",
+    "arbitrum-one": "0x004b506865409877c9fa29bfb1eba929984b9bbc"
+  }
+}

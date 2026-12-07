@@ -1,0 +1,13 @@
+{
+  "id": "hastra-wrapped-ylds",
+  "name": "Hastra Wrapped YLDS",
+  "categories": [
+    "Wrapped-Tokens",
+    "Solana Ecosystem",
+    "Base Ecosystem"
+  ],
+  "platforms": {
+    "solana": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+    "base": "0x85adb3fdc2b052cd178089df87b79fbfdafe3cf4"
+  }
+}

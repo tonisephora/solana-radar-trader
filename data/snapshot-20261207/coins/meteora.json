@@ -1,0 +1,15 @@
+{
+  "id": "meteora",
+  "name": "Meteora",
+  "categories": [
+    "Decentralized Exchange (DEX)",
+    "Exchange-based Tokens",
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Launchpad",
+    "Binance Alpha Spotlight"
+  ],
+  "platforms": {
+    "solana": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL"
+  }
+}

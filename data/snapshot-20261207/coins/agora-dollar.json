@@ -1,0 +1,42 @@
+{
+  "id": "agora-dollar",
+  "name": "AUSD",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Polygon Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Sui Ecosystem",
+    "Base Ecosystem",
+    "Immutable zkEVM Ecosystem",
+    "Injective Ecosystem",
+    "Core Ecosystem",
+    "Fraxtal Ecosystem",
+    "Fiat-backed Stablecoin",
+    "Plume Network Ecosystem",
+    "Katana Ecosystem",
+    "Monad Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "sui": "0x2053d08c1e2bd02791056171aab0fd12bd7cd7efad2ab8f6b9c8902f14df2ff2::ausd::AUSD",
+    "mantle": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "plume-network": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "polygon-pos": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "monad": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "core": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "immutable": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "fraxtal": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "binance-smart-chain": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "solana": "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+    "arbitrum-one": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "base": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "avalanche": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "katana": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+    "injective": "factory/inj1n636d9gzrqggdk66n2f97th0x8yuhfrtx520e7/ausd"
+  }
+}

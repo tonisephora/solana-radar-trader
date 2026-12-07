@@ -1,0 +1,12 @@
+{
+  "id": "jupiter-perpetuals-liquidity-provider-token",
+  "name": "Jupiter Perpetuals Liquidity Provider Token",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "LP Tokens",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dfdv-staked-sol",
+  "name": "DFDV Staked SOL",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Liquid Staked SOL"
+  ],
+  "platforms": {
+    "solana": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "jito-staked-sol",
+  "name": "Jito Staked SOL",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Base Ecosystem",
+    "Neon Ecosystem",
+    "Liquid Staked SOL",
+    "Liquid Staking",
+    "Katana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "neon-evm": "0xfa8fb7e3bd299b2a9693b1bfdcf5dd13ab57007e",
+    "base": "0x97be14dd8f994a5364573bc035d85309e7cb34de",
+    "katana": "0x6c16e26013f2431e8b2e1ba7067ecccad0db6c52"
+  }
+}

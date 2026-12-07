@@ -1,0 +1,34 @@
+{
+  "id": "injective-protocol",
+  "name": "Injective",
+  "categories": [
+    "Smart Contract Platform",
+    "Decentralized Finance (DeFi)",
+    "BNB Chain Ecosystem",
+    "Cosmos Ecosystem",
+    "Solana Ecosystem",
+    "Layer 1 (L1)",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Binance Launchpad",
+    "Injective Ecosystem",
+    "Osmosis Ecosystem",
+    "Proof of Stake (PoS)",
+    "Pantera Capital Portfolio",
+    "Secret Ecosystem",
+    "GMCI Index",
+    "Privacy Blockchain",
+    "Made in USA",
+    "Coinbase 50 Index",
+    "Quantum-Resistant"
+  ],
+  "platforms": {
+    "ethereum": "0xe28b3b32b6c345a34ff64674606124dd5aceca30",
+    "cosmos": "ibc/64BA6E31FE887D66C6F8F31C7B1A80C7CA179239677B4088BB55F5EA07DBE273",
+    "injective": "inj",
+    "osmosis": "ibc/64BA6E31FE887D66C6F8F31C7B1A80C7CA179239677B4088BB55F5EA07DBE273",
+    "secret": "secret14706vxakdzkz9a36872cs62vpl5qd84kpwvpew",
+    "binance-smart-chain": "0xa2b726b1145a4773f68593cf171187d8ebe4d495",
+    "solana": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz"
+  }
+}

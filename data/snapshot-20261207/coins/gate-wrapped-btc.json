@@ -1,0 +1,19 @@
+{
+  "id": "gate-wrapped-btc",
+  "name": "Gate Wrapped BTC",
+  "categories": [
+    "BNB Chain Ecosystem",
+    "Wrapped-Tokens",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Abstract Ecosystem"
+  ],
+  "platforms": {
+    "binance-smart-chain": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+    "ethereum": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+    "solana": "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+    "abstract": "0x0035b877c3ab50cffa9ed52ba05282c7045f78dd",
+    "base": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3"
+  }
+}

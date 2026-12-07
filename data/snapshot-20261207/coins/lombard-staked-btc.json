@@ -1,0 +1,43 @@
+{
+  "id": "lombard-staked-btc",
+  "name": "Lombard BTC",
+  "categories": [
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Ethereum Ecosystem",
+    "Sui Ecosystem",
+    "Base Ecosystem",
+    "Starknet Ecosystem",
+    "Restaking",
+    "Berachain Ecosystem",
+    "Liquid Restaking Tokens",
+    "Sonic Ecosystem",
+    "Etherlink Ecosystem",
+    "Swellchain Ecosystem",
+    "Corn Ecosystem",
+    "Liquid Staked BTC",
+    "Movement Ecosystem",
+    "Katana Ecosystem",
+    "TAC Ecosystem",
+    "Stable Ecosystem",
+    "Base Native"
+  ],
+  "platforms": {
+    "ethereum": "0x8236a87084f8b84306f72007f36f2618a5634494",
+    "berachain": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "sui": "0x3e8e9423d80e1774a7ca128fccd8bf5f1f7753be658c5e645929037f7c819040::lbtc::LBTC",
+    "swellchain": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "sonic": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "etherlink": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "corn": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "tac": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "base": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "stable": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "solana": "LBTCgU4b3wsFKsPwBn1rRZDx5DoFutM6RPiEt1TPDsY",
+    "binance-smart-chain": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+    "starknet": "0x036834A40984312F7f7de8D31e3f6305B325389eAEeA5B1c0664b2fB936461a4",
+    "movement": "0x658f4ef6f76c8eeffdc06a30946f3f06723a7f9532e2413312b2a612183759c",
+    "katana": "0xecac9c5f704e954931349da37f60e39f515c11c1"
+  }
+}

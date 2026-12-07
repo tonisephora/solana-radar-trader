@@ -1,0 +1,13 @@
+{
+  "id": "collector-crypt",
+  "name": "Collector Crypt",
+  "categories": [
+    "Solana Ecosystem",
+    "Real World Assets (RWA)",
+    "RWA Protocol",
+    "Trading Card RWA Platform"
+  ],
+  "platforms": {
+    "solana": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "janus-henderson-anemoy-aaa-clo-fund",
+  "name": "Janus Henderson Anemoy AAA CLO Fund",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Base Ecosystem",
+    "Monad Ecosystem",
+    "Tokenized Credit"
+  ],
+  "platforms": {
+    "ethereum": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+    "base": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64",
+    "solana": "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG",
+    "binance-smart-chain": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b",
+    "monad": "0xad48f183e586e92a591a610397ebf534609df797",
+    "avalanche": "0x58f93d6b1ef2f44ec379cb975657c132cbed3b6b"
+  }
+}

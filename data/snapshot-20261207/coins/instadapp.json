@@ -1,0 +1,25 @@
+{
+  "id": "instadapp",
+  "name": "Fluid",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Coinbase Ventures Portfolio",
+    "Pantera Capital Portfolio",
+    "Binance Alpha Spotlight",
+    "Plasma Ecosystem",
+    "Base Native"
+  ],
+  "platforms": {
+    "ethereum": "0x6f40d4a6237c257fff2db00fa0510deeecd303eb",
+    "plasma": "0x61e030a56d33e8260fdd81f03b162a79fe3449cd",
+    "solana": "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ",
+    "base": "0x61e030a56d33e8260fdd81f03b162a79fe3449cd",
+    "polygon-pos": "0xf50d05a1402d0adafa880d36050736f9f6ee7dee",
+    "arbitrum-one": "0x61e030a56d33e8260fdd81f03b162a79fe3449cd"
+  }
+}

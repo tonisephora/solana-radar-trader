@@ -1,0 +1,17 @@
+{
+  "id": "dogwifcoin",
+  "name": "dogwifhat",
+  "categories": [
+    "Solana Ecosystem",
+    "Meme",
+    "Dog-Themed",
+    "Solana Meme",
+    "GMCI Meme Index",
+    "GMCI Index",
+    "Unichain Ecosystem"
+  ],
+  "platforms": {
+    "solana": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "unichain": "0x97fadb3d000b953360fd011e173f12cddb5d70fa"
+  }
+}

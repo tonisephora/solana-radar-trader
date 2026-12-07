@@ -1,0 +1,16 @@
+{
+  "id": "hastra-auto",
+  "name": "Hastra AUTO",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Liquid Staking"
+  ],
+  "platforms": {
+    "solana": "GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm",
+    "ethereum": "0x997e2efbce91d170b00ea402e35a66c887ee1da9",
+    "base": "0xcb7787e319691e0993103929cf7199bf9dfa4ec8"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "drift-staked-sol",
+  "name": "Drift Staked SOL",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Liquid Staked SOL",
+    "Liquid Staking"
+  ],
+  "platforms": {
+    "solana": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ"
+  }
+}

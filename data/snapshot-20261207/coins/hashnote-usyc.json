@@ -1,0 +1,17 @@
+{
+  "id": "hashnote-usyc",
+  "name": "Circle USYC",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Tokenized Treasuries"
+  ],
+  "platforms": {
+    "ethereum": "0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+    "binance-smart-chain": "0x8d0fa28f221eb5735bc71d3a0da67ee5bc821311",
+    "solana": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn"
+  }
+}

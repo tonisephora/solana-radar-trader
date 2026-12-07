@@ -1,0 +1,13 @@
+{
+  "id": "kamino",
+  "name": "Kamino",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Lending/Borrowing Protocols",
+    "Solana Ecosystem",
+    "Binance Alpha Spotlight"
+  ],
+  "platforms": {
+    "solana": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS"
+  }
+}

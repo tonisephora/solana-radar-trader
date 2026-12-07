@@ -1,0 +1,23 @@
+{
+  "id": "allunity-chf",
+  "name": "AllUnity CHF",
+  "categories": [
+    "Stablecoins",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Fiat-backed Stablecoin",
+    "CHF Stablecoin",
+    "Tempo Ecosystem",
+    "Arc Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0xbd4dfc058eb95b8de5ceaf39966a1a70f5556f78",
+    "polygon-pos": "0xbd4dfc058eb95b8de5ceaf39966a1a70f5556f78",
+    "tempo": "0x20c00000000000000000000042109aef2f8b28e1",
+    "base": "0xbd4dfc058eb95b8de5ceaf39966a1a70f5556f78",
+    "solana": "3GJfXJvPcjuAu6VQZmcs9pAXQau8nz3z88CCpBztgQSv",
+    "arc": "0xc6df1b92a6ae61a27059c41e541a91ce8dcb1605"
+  }
+}

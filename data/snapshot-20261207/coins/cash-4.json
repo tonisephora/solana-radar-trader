@@ -1,0 +1,12 @@
+{
+  "id": "cash-4",
+  "name": "CASH",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+  }
+}

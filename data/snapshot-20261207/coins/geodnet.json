@@ -1,0 +1,17 @@
+{
+  "id": "geodnet",
+  "name": "Geodnet",
+  "categories": [
+    "Gaming (GameFi)",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Play To Earn",
+    "DePIN",
+    "Pantera Capital Portfolio",
+    "Robotics"
+  ],
+  "platforms": {
+    "polygon-pos": "0xac0f66379a6d7801d7726d5a943356a172549adb",
+    "solana": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "backpack",
+  "name": "Backpack",
+  "categories": [
+    "Exchange-based Tokens",
+    "Centralized Exchange (CEX) Token",
+    "Solana Ecosystem",
+    "Wallets"
+  ],
+  "platforms": {
+    "solana": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
+  }
+}
