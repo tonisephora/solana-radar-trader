@@ -1,0 +1,17 @@
+{
+  "name": "solana-radar-trader",
+  "version": "1.0.0",
+  "description": "CoinGecko-powered screener, backtester and position sizer for Solana-ecosystem tokens. Built for the Superteam Earn Long Tail hackathon, Trading & Financial Markets with CoinGecko Data track.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "fetch": "node main.mjs fetch",
+    "screen": "node main.mjs screen",
+    "backtest": "node main.mjs backtest",
+    "size": "node main.mjs size",
+    "report": "node main.mjs report",
+    "all": "node main.mjs all",
+    "shots": "node tools/shots.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
