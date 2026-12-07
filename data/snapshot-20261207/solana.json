@@ -1,0 +1,893 @@
+{
+  "solana": {
+    "mint": null,
+    "verified": true,
+    "note": "native SOL, no mint"
+  },
+  "chainlink": {
+    "mint": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+    "verified": true,
+    "decimals": 9,
+    "supply": "46450357876760",
+    "supply_ui": 46450.35787676,
+    "error": null
+  },
+  "hashnote-usyc": {
+    "mint": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
+    "verified": true,
+    "decimals": 6,
+    "supply": "122481545",
+    "supply_ui": 122.481545,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "pax-gold": {
+    "mint": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+    "verified": true,
+    "decimals": 6,
+    "supply": "4926865884",
+    "supply_ui": 4926.865884,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "aave": {
+    "mint": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
+    "verified": true,
+    "decimals": 8,
+    "supply": "420556916512",
+    "supply_ui": 4205.56916512,
+    "error": null
+  },
+  "ethena": {
+    "mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
+    "verified": true,
+    "decimals": 9,
+    "supply": "5231826743995677",
+    "supply_ui": 5231826.743995677,
+    "error": null
+  },
+  "pump-fun": {
+    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+    "verified": true,
+    "decimals": 6,
+    "supply": "818379124561164350",
+    "supply_ui": 818379124561.1643,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "superstate-short-duration-us-government-securities-fund-ustb": {
+    "mint": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
+    "verified": true,
+    "decimals": 6,
+    "supply": "66241407626",
+    "supply_ui": 66241.407626,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "jupiter-exchange-solana": {
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "verified": true,
+    "decimals": 6,
+    "supply": "6861485377971782",
+    "supply_ui": 6861485377.971782,
+    "error": null
+  },
+  "jito-staked-sol": {
+    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+    "verified": true,
+    "decimals": 9,
+    "supply": "7623823320611322",
+    "supply_ui": 7623823.320611322,
+    "error": null
+  },
+  "dogwifcoin": {
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "verified": true,
+    "decimals": 6,
+    "supply": "998836231080343",
+    "supply_ui": 998836231.080343,
+    "error": null,
+    "program": "Token"
+  },
+  "pyth-network": {
+    "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+    "verified": true,
+    "decimals": 6,
+    "supply": "9999957739310429",
+    "supply_ui": 9999957739.310429,
+    "error": null,
+    "program": "Token"
+  },
+  "jito-governance-token": {
+    "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+    "verified": true,
+    "decimals": 9,
+    "supply": "985840285268590712",
+    "supply_ui": 985840285.2685907,
+    "error": null,
+    "program": "Token"
+  },
+  "raydium": {
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "verified": true,
+    "decimals": 6,
+    "supply": "554997251660970",
+    "supply_ui": 554997251.66097,
+    "error": null,
+    "program": "Token"
+  },
+  "tether": {
+    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+    "verified": true,
+    "decimals": 6,
+    "supply": "3839902948905999",
+    "supply_ui": 3839902948.905999,
+    "error": null,
+    "program": "Token"
+  },
+  "coinbase-wrapped-btc": {
+    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+    "verified": true,
+    "decimals": 8,
+    "supply": "332275660892",
+    "supply_ui": 3322.75660892,
+    "error": null,
+    "program": "Token"
+  },
+  "ondo-us-dollar-yield": {
+    "mint": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
+    "verified": true,
+    "decimals": 6,
+    "supply": "6640168610139",
+    "supply_ui": 6640168.610139,
+    "error": null,
+    "program": "Token"
+  },
+  "global-dollar": {
+    "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+    "verified": true,
+    "decimals": 6,
+    "supply": "359545980010388",
+    "supply_ui": 359545980.010388,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "usds": {
+    "mint": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+    "verified": true,
+    "decimals": 6,
+    "supply": "3911844780048",
+    "supply_ui": 3911844.780048,
+    "error": null,
+    "program": "Token"
+  },
+  "usd1-wlfi": {
+    "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+    "verified": true,
+    "decimals": 6,
+    "supply": "567895001326587",
+    "supply_ui": 567895001.326587,
+    "error": null,
+    "program": "Token"
+  },
+  "paypal-usd": {
+    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "verified": true,
+    "decimals": 6,
+    "supply": "741781848304803",
+    "supply_ui": 741781848.304803,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "ethena-usde": {
+    "mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+    "verified": true,
+    "decimals": 9,
+    "supply": "268462759049356424",
+    "supply_ui": 268462759.0493564,
+    "error": null,
+    "program": "Token"
+  },
+  "wrapped-bitcoin": {
+    "mint": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
+    "verified": true,
+    "decimals": 8,
+    "supply": "10482899494",
+    "supply_ui": 104.82899494,
+    "error": null,
+    "program": "Token"
+  },
+  "usd-coin": {
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "verified": true,
+    "decimals": 6,
+    "supply": "8155218702858878",
+    "supply_ui": 8155218702.858878,
+    "error": null,
+    "program": "Token"
+  },
+  "syrupusdc": {
+    "mint": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+    "verified": true,
+    "decimals": 6,
+    "supply": "53344448235893",
+    "supply_ui": 53344448.235893,
+    "error": null,
+    "program": "Token"
+  },
+  "blackrock-usd-institutional-digital-liquidity-fund": {
+    "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+    "verified": true,
+    "decimals": 6,
+    "supply": "374475890390000",
+    "supply_ui": 374475890.39,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "ethena-staked-usde": {
+    "mint": "Eh6XEPhSwoLv5wFApukmnaVSHQ6sAnoD9BmgmwQoN2sN",
+    "verified": true,
+    "decimals": 9,
+    "supply": "4825636567862140",
+    "supply_ui": 4825636.56786214,
+    "error": null,
+    "program": "Token"
+  },
+  "wrapped-solana": {
+    "mint": "So11111111111111111111111111111111111111112",
+    "verified": true,
+    "decimals": 9,
+    "supply": "0",
+    "supply_ui": 0,
+    "error": null,
+    "program": "Token"
+  },
+  "jupiter-perpetuals-liquidity-provider-token": {
+    "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+    "verified": true,
+    "decimals": 6,
+    "supply": "176988467184765",
+    "supply_ui": 176988467.184765,
+    "error": null,
+    "program": "Token"
+  },
+  "binance-staked-sol": {
+    "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+    "verified": true,
+    "decimals": 9,
+    "supply": "7782602584718901",
+    "supply_ui": 7782602.584718901,
+    "error": null,
+    "program": "Token"
+  },
+  "render-token": {
+    "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+    "verified": true,
+    "decimals": 8,
+    "supply": "48749431662071359",
+    "supply_ui": 487494316.6207136,
+    "error": null,
+    "program": "Token"
+  },
+  "janus-henderson-anemoy-aaa-clo-fund": {
+    "mint": "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG",
+    "verified": true,
+    "decimals": 6,
+    "supply": "78659094622326",
+    "supply_ui": 78659094.622326,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "usdgo": {
+    "mint": "72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu",
+    "verified": true,
+    "decimals": 6,
+    "supply": "963881944278287",
+    "supply_ui": 963881944.278287,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "open-usd": {
+    "mint": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+    "verified": true,
+    "decimals": 6,
+    "supply": "204450494316219",
+    "supply_ui": 204450494.316219,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "ignition-fbtc": {
+    "mint": "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF",
+    "verified": true,
+    "decimals": 8,
+    "supply": "16216683928",
+    "supply_ui": 162.16683928,
+    "error": null,
+    "program": "Token"
+  },
+  "injective-protocol": {
+    "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+    "verified": true,
+    "decimals": 9,
+    "supply": "243157675883991",
+    "supply_ui": 243157.675883991,
+    "error": null,
+    "program": "Token"
+  },
+  "starknet": {
+    "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+    "verified": true,
+    "decimals": 9,
+    "supply": "38420355910638068",
+    "supply_ui": 38420355.910638064,
+    "error": null,
+    "program": "Token"
+  },
+  "payfi-strategy-token-usdc": {
+    "mint": "59obFNBzyTBGowrkif5uK7ojS58vsuWz3ZCvg6tfZAGw",
+    "verified": true,
+    "decimals": 6,
+    "supply": "353101412127519",
+    "supply_ui": 353101412.127519,
+    "error": null,
+    "program": "Token"
+  },
+  "hastra-prime": {
+    "mint": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+    "verified": true,
+    "decimals": 6,
+    "supply": "104107220130338",
+    "supply_ui": 104107220.130338,
+    "error": null,
+    "program": "Token"
+  },
+  "usdtb": {
+    "mint": "8yXrtJ54jZtE84xEBzTESKuegjcAkAuDrdAhRd8i8n3T",
+    "verified": true,
+    "decimals": 6,
+    "supply": "30297734080000",
+    "supply_ui": 30297734.08,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "sofiusd": {
+    "mint": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
+    "verified": true,
+    "decimals": 6,
+    "supply": "304309295700000",
+    "supply_ui": 304309295.7,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "susdai": {
+    "mint": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE",
+    "verified": true,
+    "decimals": 6,
+    "supply": "155517941210965",
+    "supply_ui": 155517941.210965,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "pancakeswap-token": {
+    "mint": "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL",
+    "verified": true,
+    "decimals": 9,
+    "supply": "233057696019682",
+    "supply_ui": 233057.696019682,
+    "error": null,
+    "program": "Token"
+  },
+  "euro-coin": {
+    "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+    "verified": true,
+    "decimals": 6,
+    "supply": "131888830494849",
+    "supply_ui": 131888830.494849,
+    "error": null,
+    "program": "Token"
+  },
+  "spx6900": {
+    "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+    "verified": true,
+    "decimals": 8,
+    "supply": "7789532827024544",
+    "supply_ui": 77895328.27024543,
+    "error": null,
+    "program": "Token"
+  },
+  "ousg": {
+    "mint": "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
+    "verified": true,
+    "decimals": 6,
+    "supply": "0",
+    "supply_ui": 0,
+    "error": null,
+    "program": "Token"
+  },
+  "drift-staked-sol": {
+    "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+    "verified": true,
+    "decimals": 9,
+    "supply": "1738885495751741",
+    "supply_ui": 1738885.495751741,
+    "error": null,
+    "program": "Token"
+  },
+  "solv-btc": {
+    "mint": "SoLvHDFVstC74Jr9eNLTDoG4goSUsn1RENmjNtFKZvW",
+    "verified": true,
+    "decimals": 8,
+    "supply": "482284019",
+    "supply_ui": 4.82284019,
+    "error": null,
+    "program": "Token"
+  },
+  "hastra-wrapped-ylds": {
+    "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+    "verified": true,
+    "decimals": 6,
+    "supply": "215943063516429",
+    "supply_ui": 215943063.516429,
+    "error": null,
+    "program": "Token"
+  },
+  "official-trump": {
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "verified": true,
+    "decimals": 6,
+    "supply": "999998686907022",
+    "supply_ui": 999998686.907022,
+    "error": null,
+    "program": "Token"
+  },
+  "onyc": {
+    "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+    "verified": true,
+    "decimals": 9,
+    "supply": "237357632824786701",
+    "supply_ui": 237357632.8247867,
+    "error": null,
+    "program": "Token"
+  },
+  "apxusd": {
+    "mint": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
+    "verified": true,
+    "decimals": 6,
+    "supply": "6956195646533",
+    "supply_ui": 6956195.646533,
+    "error": null,
+    "program": "Token"
+  },
+  "jupiter-staked-sol": {
+    "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+    "verified": true,
+    "decimals": 9,
+    "supply": "3859746174218814",
+    "supply_ui": 3859746.174218814,
+    "error": null,
+    "program": "Token"
+  },
+  "re-protocol-reusd": {
+    "mint": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT",
+    "verified": true,
+    "decimals": 9,
+    "supply": "9702508203461543",
+    "supply_ui": 9702508.203461545,
+    "error": null,
+    "program": "Token"
+  },
+  "societe-generale-forge-eurcv": {
+    "mint": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52",
+    "verified": true,
+    "decimals": 2,
+    "supply": "216750070",
+    "supply_ui": 2167500.7,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "pudgy-penguins": {
+    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+    "verified": true,
+    "decimals": 6,
+    "supply": "76722767836557995",
+    "supply_ui": 76722767836.558,
+    "error": null,
+    "program": "Token"
+  },
+  "dfdv-staked-sol": {
+    "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+    "verified": true,
+    "decimals": 9,
+    "supply": "1961240155132700",
+    "supply_ui": 1961240.1551327,
+    "error": null,
+    "program": "Token"
+  },
+  "world-liberty-financial": {
+    "mint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+    "verified": true,
+    "decimals": 6,
+    "supply": "774144857745501",
+    "supply_ui": 774144857.745501,
+    "error": null,
+    "program": "Token"
+  },
+  "virtual-protocol": {
+    "mint": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+    "verified": true,
+    "decimals": 9,
+    "supply": "31719535072957807",
+    "supply_ui": 31719535.072957806,
+    "error": null,
+    "program": "Token"
+  },
+  "bonk": {
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "verified": true,
+    "decimals": 5,
+    "supply": "8799426240402730897",
+    "supply_ui": 87994262404027.31,
+    "error": null,
+    "program": "Token"
+  },
+  "usx": {
+    "mint": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+    "verified": true,
+    "decimals": 6,
+    "supply": "187641041399957",
+    "supply_ui": 187641041.399957,
+    "error": null,
+    "program": "Token"
+  },
+  "grass": {
+    "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+    "verified": true,
+    "decimals": 9,
+    "supply": "999992310392158060",
+    "supply_ui": 999992310.392158,
+    "error": null,
+    "program": "Token"
+  },
+  "lombard-staked-btc": {
+    "mint": "LBTCgU4b3wsFKsPwBn1rRZDx5DoFutM6RPiEt1TPDsY",
+    "verified": true,
+    "decimals": 8,
+    "supply": "3005709468",
+    "supply_ui": 30.05709468,
+    "error": null,
+    "program": "Token"
+  },
+  "olympus": {
+    "mint": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+    "verified": true,
+    "decimals": 9,
+    "supply": "9546081350",
+    "supply_ui": 9.54608135,
+    "error": null,
+    "program": "Token"
+  },
+  "cash-4": {
+    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+    "verified": true,
+    "decimals": 6,
+    "supply": "136225646380685",
+    "supply_ui": 136225646.380685,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "nest-blackopal-liquidstone-ii-vault": {
+    "mint": "GArhnnDj3GYhmQeApKVXaRv4TQFwhPcs3SNF6FXsTeXq",
+    "verified": true,
+    "decimals": 6,
+    "supply": "24966671172157",
+    "supply_ui": 24966671.172157,
+    "error": null,
+    "program": "Token"
+  },
+  "tbtc": {
+    "mint": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+    "verified": true,
+    "decimals": 8,
+    "supply": "1779477818",
+    "supply_ui": 17.79477818,
+    "error": null,
+    "program": "Token"
+  },
+  "geodnet": {
+    "mint": "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu",
+    "verified": true,
+    "decimals": 9,
+    "supply": "302417918163197715",
+    "supply_ui": 302417918.1631977,
+    "error": null,
+    "program": "Token"
+  },
+  "zebec-network": {
+    "mint": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+    "verified": true,
+    "decimals": 6,
+    "supply": "99998765867072862",
+    "supply_ui": 99998765867.07286,
+    "error": null,
+    "program": "Token"
+  },
+  "backpack": {
+    "mint": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy",
+    "verified": true,
+    "decimals": 9,
+    "supply": "999998399136325781",
+    "supply_ui": 999998399.1363257,
+    "error": null,
+    "program": "Token"
+  },
+  "soon-2": {
+    "mint": "4eDf52YYzL6i6gbZ6FXqrLUPXbtP61f1gPSFM66M4XHe",
+    "verified": true,
+    "decimals": 9,
+    "supply": "317296238196319952",
+    "supply_ui": 317296238.19631994,
+    "error": null,
+    "program": "Token"
+  },
+  "msol": {
+    "mint": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+    "verified": true,
+    "decimals": 9,
+    "supply": "1543667206059075",
+    "supply_ui": 1543667.206059075,
+    "error": null,
+    "program": "Token"
+  },
+  "gate-wrapped-btc": {
+    "mint": "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+    "verified": true,
+    "decimals": 8,
+    "supply": "114848037335",
+    "supply_ui": 1148.48037335,
+    "error": null,
+    "program": "Token"
+  },
+  "agora-dollar": {
+    "mint": "AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+    "verified": true,
+    "decimals": 6,
+    "supply": "935918316155",
+    "supply_ui": 935918.316155,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "hastra-auto": {
+    "mint": "GNE6oDS6jHrfaV3GQVVCCp37fDnT7PiPuewMKBj2bqNm",
+    "verified": true,
+    "decimals": 6,
+    "supply": "94120049851818",
+    "supply_ui": 94120049.851818,
+    "error": null,
+    "program": "Token"
+  },
+  "collector-crypt": {
+    "mint": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+    "verified": true,
+    "decimals": 6,
+    "supply": "1971164716056837",
+    "supply_ui": 1971164716.056837,
+    "error": null,
+    "program": "Token"
+  },
+  "apyusd": {
+    "mint": "Ex8hKasfFCfj3yGuN5TyYRUjHePgVs3uYUJRT8geT7rv",
+    "verified": true,
+    "decimals": 6,
+    "supply": "3999078449958",
+    "supply_ui": 3999078.449958,
+    "error": null,
+    "program": "Token"
+  },
+  "kamino": {
+    "mint": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+    "verified": true,
+    "decimals": 6,
+    "supply": "9999954247953036",
+    "supply_ui": 9999954247.953035,
+    "error": null,
+    "program": "Token"
+  },
+  "phantom-staked-sol": {
+    "mint": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+    "verified": true,
+    "decimals": 9,
+    "supply": "1492666448998619",
+    "supply_ui": 1492666.448998619,
+    "error": null,
+    "program": "Token"
+  },
+  "zama": {
+    "mint": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh",
+    "verified": true,
+    "decimals": 9,
+    "supply": "19096417224967957",
+    "supply_ui": 19096417.224967957,
+    "error": null,
+    "program": "Token"
+  },
+  "socean-staked-sol": {
+    "mint": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+    "verified": true,
+    "decimals": 9,
+    "supply": "1244075452253594",
+    "supply_ui": 1244075.452253594,
+    "error": null,
+    "program": "Token"
+  },
+  "nvidia-xstock": {
+    "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+    "verified": true,
+    "decimals": 8,
+    "supply": "52892525058271",
+    "supply_ui": 530416.86979641,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "tether-gold-tokens": {
+    "mint": "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+    "verified": true,
+    "decimals": 6,
+    "supply": "2323706619",
+    "supply_ui": 2323.706619,
+    "error": null,
+    "program": "Token"
+  },
+  "swissborg": {
+    "mint": "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z",
+    "verified": true,
+    "decimals": 9,
+    "supply": "34173407887727013",
+    "supply_ui": 34173407.887727015,
+    "error": null,
+    "program": "Token"
+  },
+  "yzy": {
+    "mint": "DrZ26cKJDksVRWib3DVVsjo9eeXccc7hKhDJviiYEEZY",
+    "verified": true,
+    "decimals": 6,
+    "supply": "999999348209827",
+    "supply_ui": 999999348.209827,
+    "error": null,
+    "program": "Token"
+  },
+  "strategy-pp-variable-xstock": {
+    "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+    "verified": true,
+    "decimals": 8,
+    "supply": "46991914805502",
+    "supply_ui": 522160.17400146,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "basic-attention-token": {
+    "mint": "EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+    "verified": true,
+    "decimals": 8,
+    "supply": "122435655424060",
+    "supply_ui": 1224356.5542406,
+    "error": null,
+    "program": "Token"
+  },
+  "debridge": {
+    "mint": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+    "verified": true,
+    "decimals": 6,
+    "supply": "9999944884754169",
+    "supply_ui": 9999944884.754168,
+    "error": null,
+    "program": "Token"
+  },
+  "wrapped-savings-rusd": {
+    "mint": "7bxM8cRFZpzonzZtzmrcWHNX1dijrEVU4VkjjtVyBmqE",
+    "verified": true,
+    "decimals": 9,
+    "supply": "10000",
+    "supply_ui": 0.00001,
+    "error": null,
+    "program": "Token"
+  },
+  "allunity-chf": {
+    "mint": "3GJfXJvPcjuAu6VQZmcs9pAXQau8nz3z88CCpBztgQSv",
+    "verified": true,
+    "decimals": 6,
+    "supply": "520000000",
+    "supply_ui": 520,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "frax-usd": {
+    "mint": "GzX1ireZDU865FiMaKrdVB1H6AE8LAqWYCg6chrMrfBw",
+    "verified": true,
+    "decimals": 9,
+    "supply": "350080443357586",
+    "supply_ui": 350080.443357586,
+    "error": null,
+    "program": "Token"
+  },
+  "instadapp": {
+    "mint": "DuEy8wWrzCUun5ZbbG9hkVqXqqicpTQw8gB7nEAzpCHQ",
+    "verified": true,
+    "decimals": 9,
+    "supply": "418605991723516",
+    "supply_ui": 418605.991723516,
+    "error": null,
+    "program": "Token"
+  },
+  "meteora": {
+    "mint": "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL",
+    "verified": true,
+    "decimals": 6,
+    "supply": "997722830775613",
+    "supply_ui": 997722830.775613,
+    "error": null,
+    "program": "Token"
+  },
+  "circle-xstock": {
+    "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+    "verified": true,
+    "decimals": 8,
+    "supply": "111337840090592",
+    "supply_ui": 1113378.40090592,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "usd-infra": {
+    "mint": "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL",
+    "verified": true,
+    "decimals": 6,
+    "supply": "86555532934618",
+    "supply_ui": 86555532.934618,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "omnibridge-bridged-zcash-solana": {
+    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+    "verified": true,
+    "decimals": 8,
+    "supply": "10411055001352",
+    "supply_ui": 104110.55001352,
+    "error": null,
+    "program": "Token"
+  },
+  "sp500-xstock": {
+    "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "verified": true,
+    "decimals": 8,
+    "supply": "9523026814371",
+    "supply_ui": 95942.03122956,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "microstrategy-xstock": {
+    "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+    "verified": true,
+    "decimals": 8,
+    "supply": "86011484453222",
+    "supply_ui": 860114.84453222,
+    "error": null,
+    "program": "Token-2022"
+  },
+  "bc-token": {
+    "mint": "BCNT4t3rv5Hva8RnUtJUJLnxzeFAabcYp8CghC1SmWin",
+    "verified": true,
+    "decimals": 6,
+    "supply": "9989142270755072",
+    "supply_ui": 9989142270.755072,
+    "error": null,
+    "program": "Token"
+  },
+  "ozapay": {
+    "mint": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5",
+    "verified": true,
+    "decimals": 6,
+    "supply": "1000000000000000",
+    "supply_ui": 1000000000,
+    "error": null,
+    "program": "Token-2022"
+  }
+}
