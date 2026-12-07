@@ -1,0 +1,20 @@
+{
+  "id": "zebec-network",
+  "name": "Zebec Network",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Real World Assets (RWA)",
+    "Payment Solutions",
+    "DePIN",
+    "Coinbase Ventures Portfolio",
+    "Alameda Research Portfolio",
+    "Circle Ventures Portfolio",
+    "OKX Ventures Portfolio",
+    "RWA Protocol",
+    "Made in USA"
+  ],
+  "platforms": {
+    "solana": "ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "wrapped-solana",
+  "name": "Wrapped SOL",
+  "categories": [
+    "Crypto-Backed Tokens",
+    "Wrapped-Tokens",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "So11111111111111111111111111111111111111112"
+  }
+}

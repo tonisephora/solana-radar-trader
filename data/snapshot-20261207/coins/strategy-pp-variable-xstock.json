@@ -1,0 +1,16 @@
+{
+  "id": "strategy-pp-variable-xstock",
+  "name": "Strategy PP Variable xStock",
+  "categories": [
+    "Tokenized Assets",
+    "Solana Ecosystem",
+    "Tokenized Stocks",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "BackedFi xStocks Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x1aad217b8f78dba5e6693460e8470f8b1a3977f3",
+    "solana": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH"
+  }
+}

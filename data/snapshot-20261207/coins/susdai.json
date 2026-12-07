@@ -1,0 +1,21 @@
+{
+  "id": "susdai",
+  "name": "Staked USDai",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Liquid Staking Tokens",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Yield-Bearing Tokens",
+    "Plasma Ecosystem"
+  ],
+  "platforms": {
+    "arbitrum-one": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+    "plasma": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+    "base": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+    "ethereum": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+    "solana": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE"
+  }
+}

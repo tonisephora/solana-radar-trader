@@ -1,0 +1,23 @@
+{
+  "id": "societe-generale-forge-eurcv",
+  "name": "EUR CoinVertible",
+  "categories": [
+    "Stablecoins",
+    "EUR Stablecoin",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Stellar Ecosystem",
+    "XRP Ledger Ecosystem",
+    "Fiat-backed Stablecoin",
+    "Canton Ecosystem",
+    "MiCA-Compliant Stablecoin",
+    "Bank-Issued Stablecoin"
+  ],
+  "platforms": {
+    "ethereum": "0x5f7827fdeb7c20b443265fc2f40845b715385ff2",
+    "canton-network": "EURCV",
+    "solana": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52",
+    "stellar": "CANKBYNNAYKEZXLB655F2UPNTAZFK5HILZUXL7ZTFR3NF6LKDSVY7KFH",
+    "xrp": "4555524356000000000000000000000000000000.rUNaS5sqRuxZz6V7rBGhoSaZiVYA3ut4UL"
+  }
+}

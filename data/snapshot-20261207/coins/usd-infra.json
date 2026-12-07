@@ -1,0 +1,12 @@
+{
+  "id": "usd-infra",
+  "name": "USD.infra",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "dawn7ZUF7h7anFuEsDdAU1Y3HYwikwqNMAENZsQJdNL"
+  }
+}

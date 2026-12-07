@@ -1,0 +1,22 @@
+{
+  "id": "pyth-network",
+  "name": "Pyth Network",
+  "categories": [
+    "Infrastructure",
+    "Decentralized Finance (DeFi)",
+    "Oracle",
+    "Analytics",
+    "Solana Ecosystem",
+    "Neon Ecosystem",
+    "Manta Network Ecosystem",
+    "Multicoin Capital Portfolio",
+    "GMCI DeFi Index",
+    "Delphi Ventures Portfolio",
+    "GMCI Index"
+  ],
+  "platforms": {
+    "solana": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+    "neon-evm": "0x0575dd4afd93b7522fee4e0179f243eca3856137",
+    "manta-pacific": "0x90e95735378a31bfad2dcd87128fbb80ffeb6917"
+  }
+}

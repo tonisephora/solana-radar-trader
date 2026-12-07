@@ -1,0 +1,19 @@
+{
+  "id": "raydium",
+  "name": "Raydium",
+  "categories": [
+    "Decentralized Exchange (DEX)",
+    "Exchange-based Tokens",
+    "Decentralized Finance (DeFi)",
+    "Yield Farming",
+    "Automated Market Maker (AMM)",
+    "Perpetuals",
+    "Solana Ecosystem",
+    "Launchpad",
+    "GMCI DeFi Index",
+    "GMCI Index"
+  ],
+  "platforms": {
+    "solana": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+  }
+}

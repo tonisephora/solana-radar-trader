@@ -1,0 +1,14 @@
+{
+  "id": "sofiusd",
+  "name": "SoFiUSD",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x0cb6d03b0ac88a463f67b7ad99f9f3ec4678092e",
+    "solana": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS"
+  }
+}

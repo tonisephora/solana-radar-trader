@@ -1,0 +1,11 @@
+{
+  "id": "omnibridge-bridged-zcash-solana",
+  "name": "OmniBridge Bridged Zcash (Solana)",
+  "categories": [
+    "Solana Ecosystem",
+    "Bridged-Tokens"
+  ],
+  "platforms": {
+    "solana": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS"
+  }
+}

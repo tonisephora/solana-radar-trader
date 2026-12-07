@@ -1,0 +1,19 @@
+{
+  "id": "open-usd",
+  "name": "Open USD",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Fiat-backed Stablecoin",
+    "Tempo Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x9f6f3991d525015a6f8caf062c83b62fd3ac4436",
+    "base": "0xb2000000000000000000002feb517dfec7415344",
+    "solana": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+    "tempo": "0x20c0000000000000000000006a37da5c996874be"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "sp500-xstock",
+  "name": "SP500 xStock",
+  "categories": [
+    "Tokenized Assets",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Hyperliquid Ecosystem",
+    "Tokenized Exchange-Traded Funds (ETFs)",
+    "BackedFi xStocks Ecosystem",
+    "Monad Ecosystem",
+    "Tokenized Exchange-Traded Product (ETPs)"
+  ],
+  "platforms": {
+    "arbitrum-one": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",
+    "ethereum": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",
+    "binance-smart-chain": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48",
+    "solana": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+    "hyperliquid": "0x29067197b3125c8b82ad0f338e4a31b2",
+    "monad": "0x90a2a4c76b5d8c0bc892a69ea28aa775a8f2dd48"
+  }
+}

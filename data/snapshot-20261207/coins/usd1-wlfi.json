@@ -1,0 +1,30 @@
+{
+  "id": "usd1-wlfi",
+  "name": "USD1",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Aptos Ecosystem",
+    "Mantle Ecosystem",
+    "Tron Ecosystem",
+    "Morph L2 Ecosystem",
+    "World Liberty Financial Portfolio",
+    "Plume Network Ecosystem",
+    "Trump-Affiliated",
+    "Monad Ecosystem"
+  ],
+  "platforms": {
+    "binance-smart-chain": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "plume-network": "0x111111d2bf19e43c34263401e0cad979ed1cdb61",
+    "ethereum": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+    "solana": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+    "tron": "TPFqcBAaaUMCSVRCqPaQ9QnzKhmuoLR6Rc",
+    "monad": "0x111111d2bf19e43c34263401e0cad979ed1cdb61",
+    "mantle": "0x111111d2bf19e43c34263401e0cad979ed1cdb61",
+    "aptos": "0x05fabd1b12e39967a3c24e91b7b8f67719a6dacee74f3c8b9fb7d93e855437d2",
+    "morph-l2": "0x111111d2bf19e43c34263401e0cad979ed1cdb61"
+  }
+}

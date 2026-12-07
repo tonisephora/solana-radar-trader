@@ -1,0 +1,15 @@
+{
+  "id": "swissborg",
+  "name": "SwissBorg",
+  "categories": [
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Energi Ecosystem",
+    "CeFi"
+  ],
+  "platforms": {
+    "ethereum": "0x64d0f55cd8c7133a9d7102b13987235f486f2224",
+    "solana": "3dQTr7ror2QPKQ3GbBCokJUmjErGg8kTJzdnYjNfvi3Z",
+    "energi": "0x5666444647f4fd66decf411d69f994b8244ebee3"
+  }
+}

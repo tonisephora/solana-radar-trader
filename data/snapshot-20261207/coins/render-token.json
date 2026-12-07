@@ -1,0 +1,23 @@
+{
+  "id": "render-token",
+  "name": "Render",
+  "categories": [
+    "Artificial Intelligence (AI)",
+    "NFT",
+    "Metaverse",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "DePIN",
+    "Multicoin Capital Portfolio",
+    "Alameda Research Portfolio",
+    "GMCI DePIN Index",
+    "GMCI 30 Index",
+    "GMCI Index",
+    "Made in USA",
+    "Coinbase 50 Index"
+  ],
+  "platforms": {
+    "ethereum": "0x6de037ef9ad2725eb40118bb1702ebb27e4aeb24",
+    "solana": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof"
+  }
+}

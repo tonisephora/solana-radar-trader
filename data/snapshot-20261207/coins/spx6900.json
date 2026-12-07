@@ -1,0 +1,22 @@
+{
+  "id": "spx6900",
+  "name": "SPX6900",
+  "categories": [
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Meme",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Bridged-Tokens",
+    "Murad Picks",
+    "Stock market-themed",
+    "4chan-Themed",
+    "Base Native"
+  ],
+  "platforms": {
+    "ethereum": "0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
+    "base": "0x50da645f148798f68ef2d7db7c1cb22a6819bb2c",
+    "solana": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+    "avalanche": "0x6f911b6b39bcc665a463129c94b5380a4387b7eb"
+  }
+}

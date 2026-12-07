@@ -1,0 +1,12 @@
+{
+  "id": "usx",
+  "name": "USX",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG"
+  }
+}

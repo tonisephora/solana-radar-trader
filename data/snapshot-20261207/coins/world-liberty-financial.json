@@ -1,0 +1,17 @@
+{
+  "id": "world-liberty-financial",
+  "name": "World Liberty Financial",
+  "categories": [
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Stablecoin Issuer",
+    "Made in USA",
+    "Trump-Affiliated"
+  ],
+  "platforms": {
+    "ethereum": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+    "solana": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+    "binance-smart-chain": "0x47474747477b199288bf72a1d702f7fe0fb1deea"
+  }
+}

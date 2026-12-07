@@ -1,0 +1,11 @@
+{
+  "id": "payfi-strategy-token-usdc",
+  "name": "PayFi Strategy Token USDC",
+  "categories": [
+    "Decentralized Finance (DeFi)",
+    "Solana Ecosystem"
+  ],
+  "platforms": {
+    "solana": "59obFNBzyTBGowrkif5uK7ojS58vsuWz3ZCvg6tfZAGw"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "superstate-short-duration-us-government-securities-fund-ustb",
+  "name": "Invesco Short Duration US Government Securities Fund",
+  "categories": [
+    "Tokenized Assets",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Plume Network Ecosystem",
+    "Superstate Ecosystem",
+    "Tokenized Treasuries"
+  ],
+  "platforms": {
+    "ethereum": "0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+    "plume-network": "0xe4fa682f94610ccd170680cc3b045d77d9e528a8",
+    "solana": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2"
+  }
+}

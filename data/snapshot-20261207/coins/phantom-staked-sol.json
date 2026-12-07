@@ -1,0 +1,13 @@
+{
+  "id": "phantom-staked-sol",
+  "name": "Phantom Staked SOL",
+  "categories": [
+    "Solana Ecosystem",
+    "Liquid Staking Tokens",
+    "Liquid Staked SOL",
+    "Liquid Staking"
+  ],
+  "platforms": {
+    "solana": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "tbtc",
+  "name": "tBTC",
+  "categories": [
+    "Crypto-Backed Tokens",
+    "Decentralized Finance (DeFi)",
+    "Tokenized BTC",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Optimism Ecosystem",
+    "Sui Ecosystem",
+    "Base Ecosystem",
+    "Starknet Ecosystem",
+    "Hydration Ecosystem",
+    "BOB Network Ecosystem",
+    "Base Native"
+  ],
+  "platforms": {
+    "ethereum": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+    "sui": "0x77045f1b9f811a7a8fb9ebd085b5b0c55c5cb0d1520ff55f7037f89b5da9f5f1::TBTC::TBTC",
+    "hydration": "asset_registry%2F1000765",
+    "polygon-pos": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+    "starknet": "0x04daa17763b286d1e59b97c283c0b8c949994c361e426a28f743c67bdfe9a32f",
+    "base": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+    "arbitrum-one": "0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40",
+    "solana": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+    "optimistic-ethereum": "0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40",
+    "bob-network": "0xbba2ef945d523c4e2608c9e1214c2cc64d4fc2e2"
+  }
+}

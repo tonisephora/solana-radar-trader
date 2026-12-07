@@ -1,0 +1,25 @@
+{
+  "id": "re-protocol-reusd",
+  "name": "Re Protocol reUSD",
+  "categories": [
+    "Stablecoins",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Base Ecosystem",
+    "Ink Ecosystem",
+    "Yield-Bearing Stablecoin",
+    "Base Native"
+  ],
+  "platforms": {
+    "ethereum": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72",
+    "solana": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT",
+    "arbitrum-one": "0x76ce01f0ef25aa66cc5f1e546a005e4a63b25609",
+    "base": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea",
+    "ink": "0x5bcf6b008bf80b9296238546bace1797657b05d6",
+    "binance-smart-chain": "0xba9425ec55ee0e72216d18e0ad8bbba2553bfb60",
+    "avalanche": "0x180af87b47bf272b2df59dccf2d76a6eafa625bf"
+  }
+}

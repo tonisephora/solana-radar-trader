@@ -1,0 +1,42 @@
+{
+  "id": "tether-gold-tokens",
+  "name": "Tether Gold Tokens",
+  "categories": [
+    "Tokenized Assets",
+    "Tokenized Gold",
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Avalanche Ecosystem",
+    "Polygon Ecosystem",
+    "Arbitrum Ecosystem",
+    "Celo Ecosystem",
+    "Real World Assets (RWA)",
+    "TON Ecosystem",
+    "Tokenized Commodities",
+    "Conflux Ecosystem",
+    "Hyperliquid Ecosystem",
+    "Bridged-Tokens",
+    "Ink Ecosystem",
+    "HyperEVM Ecosystem",
+    "Plasma Ecosystem",
+    "Monad Ecosystem",
+    "Stable Ecosystem",
+    "Tether Ecosystem"
+  ],
+  "platforms": {
+    "hyperevm": "0xf4d9235269a96aadafc9adae454a0618ebe37949",
+    "plasma": "0x1b64b9025eebb9a6239575df9ea4b9ac46d4d193",
+    "avalanche": "0x2775d5105276781b4b85ba6ea6a6653beed1dd32",
+    "monad": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+    "celo": "0xaf37e8b6c9ed7f6318979f56fc287d76c30847ff",
+    "ink": "0xf50258d3c1dd88946c567920b986a12e65b50dac",
+    "conflux": "0xacc6efbe554397b741baadecf0120780b858f5f4",
+    "binance-smart-chain": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
+    "the-open-network": "EQA1R_LuQCLHlMgOo1S4G7Y7W1cd0FrAkbA10Zq7rddKxi9k",
+    "hyperliquid": "0xfd61ec89811ba3cf2ae12d0ed8ef1afd",
+    "stable": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+    "solana": "AymATz4TCL9sWNEEV9Kvyz45CHVhDZ6kUgjTJPzLpU9P",
+    "polygon-pos": "0xf1815bd50389c46847f0bda824ec8da914045d14",
+    "arbitrum-one": "0x40461291347e1ecbb09499f3371d3f17f10d7159"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zama",
+  "name": "Zama",
+  "categories": [
+    "BNB Chain Ecosystem",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Cross-chain Communication",
+    "Binance Wallet IDO",
+    "CoinList Launchpad",
+    "Privacy Infrastructure",
+    "Zama Gateway Mainnet Ecosystem",
+    "Privacy"
+  ],
+  "platforms": {
+    "ethereum": "0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3",
+    "binance-smart-chain": "0x6907a5986c4950bdaf2f81828ec0737ce787519f",
+    "zama-gateway-mainnet": "0xce762c7fdaac795d31a266b9247f8958c159c6d4",
+    "solana": "4Zp52aF4hZi9fzH19xpbWKYKQvgLyCN67KFbrQDqeTKh"
+  }
+}

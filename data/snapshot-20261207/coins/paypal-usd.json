@@ -1,0 +1,31 @@
+{
+  "id": "paypal-usd",
+  "name": "PayPal USD",
+  "categories": [
+    "Stablecoins",
+    "USD Stablecoin",
+    "Solana Ecosystem",
+    "Polygon Ecosystem",
+    "Arbitrum Ecosystem",
+    "Ethereum Ecosystem",
+    "Starknet Ecosystem",
+    "Stellar Ecosystem",
+    "X Layer Ecosystem",
+    "Fiat-backed Stablecoin",
+    "Ink Ecosystem",
+    "Made in USA",
+    "Stable Ecosystem",
+    "Paxos Ecosystem",
+    "GENIUS Act Compliant Stablecoin"
+  ],
+  "platforms": {
+    "ethereum": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+    "polygon-pos": "0x99af3eea856556646c98c8b9b2548fe815240750",
+    "ink": "0x142cdc44890978b506e745bb3bd11607b7f7faef",
+    "x-layer": "0x87b4a8176b3df6b71e26cc095edcaf4db07506b4",
+    "stable": "0x28f1f38a9f7db1f769a71af0a13e8bace2ab0e9f",
+    "solana": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+    "arbitrum-one": "0x46850ad61c2b7d64d08c9c754f45254596696984",
+    "stellar": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2"
+  }
+}

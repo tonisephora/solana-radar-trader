@@ -1,0 +1,19 @@
+{
+  "id": "pax-gold",
+  "name": "PAX Gold",
+  "categories": [
+    "Tokenized Assets",
+    "Tokenized Gold",
+    "Solana Ecosystem",
+    "Ethereum Ecosystem",
+    "Real World Assets (RWA)",
+    "Base Ecosystem",
+    "Tokenized Commodities",
+    "Paxos Ecosystem"
+  ],
+  "platforms": {
+    "ethereum": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "base": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+    "solana": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "ozapay",
+  "name": "Ozapay",
+  "categories": [
+    "Solana Ecosystem",
+    "Payment Solutions"
+  ],
+  "platforms": {
+    "solana": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5"
+  }
+}
