@@ -1,0 +1,1864 @@
+{
+  "as_of": "2026-12-07",
+  "source": "CoinGecko public API (no key) + Solana public RPC",
+  "sol_30d_pct": -30.9086,
+  "universe": 100,
+  "ranked": 56,
+  "excluded": [
+    {
+      "id": "tether",
+      "symbol": "usdt",
+      "name": "Tether",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usd-coin",
+      "symbol": "usdc",
+      "name": "USDC",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usds",
+      "symbol": "usds",
+      "name": "USDS",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "wrapped-bitcoin",
+      "symbol": "wbtc",
+      "name": "Wrapped Bitcoin",
+      "reason": "wrapped asset"
+    },
+    {
+      "id": "coinbase-wrapped-btc",
+      "symbol": "cbbtc",
+      "name": "Coinbase Wrapped BTC",
+      "reason": "wrapped asset"
+    },
+    {
+      "id": "ethena-usde",
+      "symbol": "usde",
+      "name": "Ethena USDe",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "global-dollar",
+      "symbol": "usdg",
+      "name": "Global Dollar",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "symbol": "usdy",
+      "name": "Ondo US Dollar Yield",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "paypal-usd",
+      "symbol": "pyusd",
+      "name": "PayPal USD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "hashnote-usyc",
+      "symbol": "usyc",
+      "name": "Circle USYC",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usd1-wlfi",
+      "symbol": "usd1",
+      "name": "USD1",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "blackrock-usd-institutional-digital-liquidity-fund",
+      "symbol": "buidl",
+      "name": "BlackRock USD Institutional Digital Liquidity Fund",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "open-usd",
+      "symbol": "ousd",
+      "name": "Open USD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "ethena-staked-usde",
+      "symbol": "susde",
+      "name": "Ethena Staked USDe",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usdgo",
+      "symbol": "usdgo",
+      "name": "USDGO",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "wrapped-solana",
+      "symbol": "wsol",
+      "name": "Wrapped SOL",
+      "reason": "wrapped asset"
+    },
+    {
+      "id": "superstate-short-duration-us-government-securities-fund-ustb",
+      "symbol": "ustb",
+      "name": "Invesco Short Duration US Government Securities Fund",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "janus-henderson-anemoy-aaa-clo-fund",
+      "symbol": "jaaa",
+      "name": "Janus Henderson Anemoy AAA CLO Fund",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "syrupusdc",
+      "symbol": "syrupusdc",
+      "name": "syrupUSDC",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "euro-coin",
+      "symbol": "eurc",
+      "name": "EURC",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "payfi-strategy-token-usdc",
+      "symbol": "pstusdc",
+      "name": "PayFi Strategy Token USDC",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "sofiusd",
+      "symbol": "sofid",
+      "name": "SoFiUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "susdai",
+      "symbol": "susdai",
+      "name": "Staked USDai",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "hastra-prime",
+      "symbol": "prime",
+      "name": "Hastra PRIME",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usdtb",
+      "symbol": "usdtb",
+      "name": "USDtb",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "ousg",
+      "symbol": "ousg",
+      "name": "Ondo Short-Term U.S. Government Bond Fund",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "re-protocol-reusd",
+      "symbol": "reusd",
+      "name": "Re Protocol reUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "apxusd",
+      "symbol": "apxusd",
+      "name": "apxUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "onyc",
+      "symbol": "onyc",
+      "name": "OnRe Tokenized Reinsurance",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "hastra-wrapped-ylds",
+      "symbol": "wylds",
+      "name": "Hastra Wrapped YLDS",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usx",
+      "symbol": "usx",
+      "name": "USX",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "societe-generale-forge-eurcv",
+      "symbol": "eurcv",
+      "name": "EUR CoinVertible",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "nest-blackopal-liquidstone-ii-vault",
+      "symbol": "nopal",
+      "name": "Nest BlackOpal LiquidStone II Vault",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "gate-wrapped-btc",
+      "symbol": "gtbtc",
+      "name": "Gate Wrapped BTC",
+      "reason": "wrapped asset"
+    },
+    {
+      "id": "agora-dollar",
+      "symbol": "ausd",
+      "name": "AUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "cash-4",
+      "symbol": "cash",
+      "name": "CASH",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "apyusd",
+      "symbol": "apyusd",
+      "name": "apyUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "hastra-auto",
+      "symbol": "auto",
+      "name": "Hastra AUTO",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "wrapped-savings-rusd",
+      "symbol": "wsrusd",
+      "name": "Wrapped Savings rUSD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "allunity-chf",
+      "symbol": "chfau",
+      "name": "AllUnity CHF",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "yzy",
+      "symbol": "yzy",
+      "name": "YZY",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "frax-usd",
+      "symbol": "frxusd",
+      "name": "Frax USD",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "usd-infra",
+      "symbol": "usd.infra",
+      "name": "USD.infra",
+      "reason": "pegged / cash-like asset"
+    },
+    {
+      "id": "omnibridge-bridged-zcash-solana",
+      "symbol": "zec",
+      "name": "OmniBridge Bridged Zcash (Solana)",
+      "reason": "wrapped asset"
+    }
+  ],
+  "rows": [
+    {
+      "rank": 1,
+      "id": "starknet",
+      "symbol": "strk",
+      "name": "Starknet",
+      "price": 0.05435,
+      "market_cap": 429880584,
+      "market_cap_rank": 99,
+      "volume_24h": 588898229,
+      "turnover_24h": 1.3699,
+      "change_24h_pct": -14.68,
+      "change_7d_pct": 94.68,
+      "change_30d_pct": 35.34,
+      "relative_30d_vs_sol_pct": 66.25,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.775,
+      "legs": {
+        "relative_strength": 0.99,
+        "trend": 0,
+        "liquidity": 1,
+        "value": 0.725
+      },
+      "score": 82.8,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "pax-gold",
+      "symbol": "paxg",
+      "name": "PAX Gold",
+      "price": 3742.59,
+      "market_cap": 1673982073,
+      "market_cap_rank": 43,
+      "volume_24h": 159451250,
+      "turnover_24h": 0.0953,
+      "change_24h_pct": -0.37,
+      "change_7d_pct": 2.76,
+      "change_30d_pct": -7.89,
+      "relative_30d_vs_sol_pct": 23.02,
+      "trend_vs_sma30_pct": -0.14,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.726,
+        "trend": -0.009,
+        "liquidity": 0.957,
+        "value": 0.931
+      },
+      "score": 79.1,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 3,
+      "id": "ozapay",
+      "symbol": "oza",
+      "name": "Ozapay",
+      "price": 0.093773,
+      "market_cap": 85294183,
+      "market_cap_rank": 253,
+      "volume_24h": 1958.04,
+      "turnover_24h": 0,
+      "change_24h_pct": -0.35,
+      "change_7d_pct": 15.98,
+      "change_30d_pct": 63.22,
+      "relative_30d_vs_sol_pct": 94.13,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.91,
+      "legs": {
+        "relative_strength": 0.999,
+        "trend": 0,
+        "liquidity": 0,
+        "value": 0.878
+      },
+      "score": 74.1,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "tether-gold-tokens",
+      "symbol": "xaut0",
+      "name": "Tether Gold Tokens",
+      "price": 3738.87,
+      "market_cap": 106671006,
+      "market_cap_rank": null,
+      "volume_24h": 2464363,
+      "turnover_24h": 0.0231,
+      "change_24h_pct": -0.28,
+      "change_7d_pct": 2.96,
+      "change_30d_pct": -7.72,
+      "relative_30d_vs_sol_pct": 23.19,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.729,
+        "trend": 0,
+        "liquidity": 0.432,
+        "value": 0.931
+      },
+      "score": 74.1,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 5,
+      "id": "debridge",
+      "symbol": "dbr",
+      "name": "deBridge",
+      "price": 0.01342545,
+      "market_cap": 87699592,
+      "market_cap_rank": 244,
+      "volume_24h": 872679,
+      "turnover_24h": 0.01,
+      "change_24h_pct": 3.44,
+      "change_7d_pct": -2.27,
+      "change_30d_pct": 2.61,
+      "relative_30d_vs_sol_pct": 33.52,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.653,
+      "legs": {
+        "relative_strength": 0.872,
+        "trend": 0,
+        "liquidity": 0.196,
+        "value": 0.471
+      },
+      "score": 70.8,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "dfdv-staked-sol",
+      "symbol": "dfdvsol",
+      "name": "DFDV Staked SOL",
+      "price": 116.55,
+      "market_cap": 215565946,
+      "market_cap_rank": null,
+      "volume_24h": 0,
+      "turnover_24h": 0,
+      "change_24h_pct": 0,
+      "change_7d_pct": -6,
+      "change_30d_pct": -4.81,
+      "relative_30d_vs_sol_pct": 26.1,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.779,
+        "trend": 0,
+        "liquidity": 0,
+        "value": 0.931
+      },
+      "score": 70.6,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity",
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "drift-staked-sol",
+      "symbol": "dsol",
+      "name": "Drift Staked SOL",
+      "price": 128.92,
+      "market_cap": 294395677,
+      "market_cap_rank": null,
+      "volume_24h": 0,
+      "turnover_24h": 0,
+      "change_24h_pct": 0,
+      "change_7d_pct": -5.95,
+      "change_30d_pct": -4.74,
+      "relative_30d_vs_sol_pct": 26.17,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.78,
+        "trend": 0,
+        "liquidity": 0,
+        "value": 0.931
+      },
+      "score": 70.6,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity",
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "zebec-network",
+      "symbol": "zbcn",
+      "name": "Zebec Network",
+      "price": 0.00140535,
+      "market_cap": 140523963,
+      "market_cap_rank": 177,
+      "volume_24h": 7988176,
+      "turnover_24h": 0.0568,
+      "change_24h_pct": 2.39,
+      "change_7d_pct": -11.14,
+      "change_30d_pct": -23.47,
+      "relative_30d_vs_sol_pct": 7.43,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.289,
+        "trend": 0,
+        "liquidity": 0.813,
+        "value": 0.931
+      },
+      "score": 70.2,
+      "signal": "strong",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 9,
+      "id": "sp500-xstock",
+      "symbol": "spyx",
+      "name": "SP500 xStock",
+      "price": 727.23,
+      "market_cap": 82505109,
+      "market_cap_rank": 256,
+      "volume_24h": 4536884,
+      "turnover_24h": 0.055,
+      "change_24h_pct": 0.06,
+      "change_7d_pct": -0.58,
+      "change_30d_pct": -1.89,
+      "relative_30d_vs_sol_pct": 29.01,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.381,
+      "legs": {
+        "relative_strength": 0.821,
+        "trend": 0,
+        "liquidity": 0.8,
+        "value": -0.377
+      },
+      "score": 69.6,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 10,
+      "id": "soon-2",
+      "symbol": "soon",
+      "name": "SOON",
+      "price": 0.220522,
+      "market_cap": 143445385,
+      "market_cap_rank": 175,
+      "volume_24h": 4877816,
+      "turnover_24h": 0.034,
+      "change_24h_pct": 1.36,
+      "change_7d_pct": -11.22,
+      "change_30d_pct": -16.86,
+      "relative_30d_vs_sol_pct": 14.05,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.64,
+      "legs": {
+        "relative_strength": 0.509,
+        "trend": 0,
+        "liquidity": 0.592,
+        "value": 0.436
+      },
+      "score": 68.1,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "pancakeswap-token",
+      "symbol": "cake",
+      "name": "PancakeSwap",
+      "price": 1.34,
+      "market_cap": 425586087,
+      "market_cap_rank": 100,
+      "volume_24h": 39240057,
+      "turnover_24h": 0.0922,
+      "change_24h_pct": 2.71,
+      "change_7d_pct": -11.85,
+      "change_30d_pct": -29.51,
+      "relative_30d_vs_sol_pct": 1.4,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.965,
+      "legs": {
+        "relative_strength": 0.056,
+        "trend": 0,
+        "liquidity": 0.951,
+        "value": 0.914
+      },
+      "score": 67.3,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "dogwifcoin",
+      "symbol": "wif",
+      "name": "dogwifhat",
+      "price": 0.125588,
+      "market_cap": 125427902,
+      "market_cap_rank": 190,
+      "volume_24h": 37619680,
+      "turnover_24h": 0.2999,
+      "change_24h_pct": 3.89,
+      "change_7d_pct": -7.75,
+      "change_30d_pct": -21.95,
+      "relative_30d_vs_sol_pct": 8.95,
+      "trend_vs_sma30_pct": -7.57,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.344,
+        "trend": -0.466,
+        "liquidity": 1,
+        "value": 0.931
+      },
+      "score": 66,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "swissborg",
+      "symbol": "borg",
+      "name": "SwissBorg",
+      "price": 0.119329,
+      "market_cap": 117067424,
+      "market_cap_rank": 203,
+      "volume_24h": 202056,
+      "turnover_24h": 0.0017,
+      "change_24h_pct": 1.61,
+      "change_7d_pct": -8.75,
+      "change_30d_pct": -20.02,
+      "relative_30d_vs_sol_pct": 10.89,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.41,
+        "trend": 0,
+        "liquidity": 0.035,
+        "value": 0.931
+      },
+      "score": 64.5,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity",
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "olympus",
+      "symbol": "ohm",
+      "name": "Olympus",
+      "price": 14.23,
+      "market_cap": 211435892,
+      "market_cap_rank": 139,
+      "volume_24h": 325485,
+      "turnover_24h": 0.0015,
+      "change_24h_pct": 3.72,
+      "change_7d_pct": -2.25,
+      "change_30d_pct": -17.29,
+      "relative_30d_vs_sol_pct": 13.62,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.751,
+      "legs": {
+        "relative_strength": 0.497,
+        "trend": 0,
+        "liquidity": 0.031,
+        "value": 0.685
+      },
+      "score": 64.1,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity",
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "spx6900",
+      "symbol": "spx",
+      "name": "SPX6900",
+      "price": 0.264604,
+      "market_cap": 246273115,
+      "market_cap_rank": 128,
+      "volume_24h": 5310693,
+      "turnover_24h": 0.0216,
+      "change_24h_pct": 11.73,
+      "change_7d_pct": -1.37,
+      "change_30d_pct": -26.71,
+      "relative_30d_vs_sol_pct": 4.2,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.166,
+        "trend": 0,
+        "liquidity": 0.406,
+        "value": 0.931
+      },
+      "score": 64,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 16,
+      "id": "tbtc",
+      "symbol": "tbtc",
+      "name": "tBTC",
+      "price": 47641,
+      "market_cap": 139335435,
+      "market_cap_rank": null,
+      "volume_24h": 8871488,
+      "turnover_24h": 0.0637,
+      "change_24h_pct": 6.1,
+      "change_7d_pct": -19.46,
+      "change_30d_pct": -37.15,
+      "relative_30d_vs_sol_pct": -6.24,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": -0.245,
+        "trend": 0,
+        "liquidity": 0.855,
+        "value": 0.931
+      },
+      "score": 61.3,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 17,
+      "id": "jupiter-exchange-solana",
+      "symbol": "jup",
+      "name": "Jupiter",
+      "price": 0.213181,
+      "market_cap": 707068963,
+      "market_cap_rank": 80,
+      "volume_24h": 51648710,
+      "turnover_24h": 0.073,
+      "change_24h_pct": 3.37,
+      "change_7d_pct": -12.49,
+      "change_30d_pct": -11.53,
+      "relative_30d_vs_sol_pct": 19.38,
+      "trend_vs_sma30_pct": -10.55,
+      "circulating_ratio": 0.484,
+      "legs": {
+        "relative_strength": 0.65,
+        "trend": -0.606,
+        "liquidity": 0.898,
+        "value": -0.054
+      },
+      "score": 60.9,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 18,
+      "id": "nvidia-xstock",
+      "symbol": "nvdax",
+      "name": "NVIDIA xStock",
+      "price": 133.46,
+      "market_cap": 120217955,
+      "market_cap_rank": 196,
+      "volume_24h": 14022998,
+      "turnover_24h": 0.1166,
+      "change_24h_pct": -1.35,
+      "change_7d_pct": -10.19,
+      "change_30d_pct": -29.03,
+      "relative_30d_vs_sol_pct": 1.88,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.487,
+      "legs": {
+        "relative_strength": 0.075,
+        "trend": 0,
+        "liquidity": 0.981,
+        "value": -0.045
+      },
+      "score": 60.8,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 19,
+      "id": "msol",
+      "symbol": "msol",
+      "name": "Marinade Staked SOL",
+      "price": 88.01,
+      "market_cap": 135859759,
+      "market_cap_rank": null,
+      "volume_24h": 1863305,
+      "turnover_24h": 0.0137,
+      "change_24h_pct": 3.12,
+      "change_7d_pct": -12.71,
+      "change_30d_pct": -30.74,
+      "relative_30d_vs_sol_pct": 0.17,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.007,
+        "trend": 0,
+        "liquidity": 0.268,
+        "value": 0.931
+      },
+      "score": 59.8,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 20,
+      "id": "jupiter-staked-sol",
+      "symbol": "jupsol",
+      "name": "Jupiter Staked SOL",
+      "price": 75.87,
+      "market_cap": 292721614,
+      "market_cap_rank": null,
+      "volume_24h": 2422369,
+      "turnover_24h": 0.0083,
+      "change_24h_pct": 3.28,
+      "change_7d_pct": -12.71,
+      "change_30d_pct": -30.61,
+      "relative_30d_vs_sol_pct": 0.29,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.012,
+        "trend": 0,
+        "liquidity": 0.164,
+        "value": 0.931
+      },
+      "score": 58.8,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "socean-staked-sol",
+      "symbol": "inf",
+      "name": "Sanctum Infinity",
+      "price": 90.91,
+      "market_cap": 113104970,
+      "market_cap_rank": null,
+      "volume_24h": 738559,
+      "turnover_24h": 0.0065,
+      "change_24h_pct": 3.12,
+      "change_7d_pct": -12.54,
+      "change_30d_pct": -30.51,
+      "relative_30d_vs_sol_pct": 0.4,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.016,
+        "trend": 0,
+        "liquidity": 0.13,
+        "value": 0.931
+      },
+      "score": 58.6,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 22,
+      "id": "phantom-staked-sol",
+      "symbol": "psol",
+      "name": "Phantom Staked SOL",
+      "price": 68.82,
+      "market_cap": 102804442,
+      "market_cap_rank": null,
+      "volume_24h": 86919,
+      "turnover_24h": 0.0008,
+      "change_24h_pct": 3.14,
+      "change_7d_pct": -12.59,
+      "change_30d_pct": -30.53,
+      "relative_30d_vs_sol_pct": 0.38,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.015,
+        "trend": 0,
+        "liquidity": 0.017,
+        "value": 0.931
+      },
+      "score": 57.4,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 23,
+      "id": "jupiter-perpetuals-liquidity-provider-token",
+      "symbol": "jlp",
+      "name": "Jupiter Perpetuals Liquidity Provider Token",
+      "price": 3.34,
+      "market_cap": 590993357,
+      "market_cap_rank": null,
+      "volume_24h": 5295664,
+      "turnover_24h": 0.009,
+      "change_24h_pct": 2.44,
+      "change_7d_pct": -7.98,
+      "change_30d_pct": -20.51,
+      "relative_30d_vs_sol_pct": 10.4,
+      "trend_vs_sma30_pct": -9.53,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.394,
+        "trend": -0.562,
+        "liquidity": 0.177,
+        "value": 0.931
+      },
+      "score": 57.2,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 24,
+      "id": "bonk",
+      "symbol": "bonk",
+      "name": "Bonk",
+      "price": 0.00000196,
+      "market_cap": 172452375,
+      "market_cap_rank": 155,
+      "volume_24h": 24172448,
+      "turnover_24h": 0.1402,
+      "change_24h_pct": 8.46,
+      "change_7d_pct": -5.93,
+      "change_30d_pct": -30.18,
+      "relative_30d_vs_sol_pct": 0.73,
+      "trend_vs_sma30_pct": -13.38,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.029,
+        "trend": -0.712,
+        "liquidity": 0.993,
+        "value": 0.931
+      },
+      "score": 56.7,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 25,
+      "id": "pudgy-penguins",
+      "symbol": "pengu",
+      "name": "Pudgy Penguins",
+      "price": 0.00351376,
+      "market_cap": 220811063,
+      "market_cap_rank": 135,
+      "volume_24h": 46028257,
+      "turnover_24h": 0.2085,
+      "change_24h_pct": 1.61,
+      "change_7d_pct": -18.38,
+      "change_30d_pct": -45.91,
+      "relative_30d_vs_sol_pct": -15,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.819,
+      "legs": {
+        "relative_strength": -0.537,
+        "trend": 0,
+        "liquidity": 1,
+        "value": 0.787
+      },
+      "score": 56.5,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 26,
+      "id": "circle-xstock",
+      "symbol": "crclx",
+      "name": "Circle xStock",
+      "price": 44.81,
+      "market_cap": 93610487,
+      "market_cap_rank": 233,
+      "volume_24h": 11695727,
+      "turnover_24h": 0.1249,
+      "change_24h_pct": 0.79,
+      "change_7d_pct": -8.95,
+      "change_30d_pct": -33.75,
+      "relative_30d_vs_sol_pct": -2.84,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.434,
+      "legs": {
+        "relative_strength": -0.113,
+        "trend": 0,
+        "liquidity": 0.987,
+        "value": -0.218
+      },
+      "score": 56.3,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 27,
+      "id": "geodnet",
+      "symbol": "geod",
+      "name": "Geodnet",
+      "price": 0.179826,
+      "market_cap": 135643271,
+      "market_cap_rank": 180,
+      "volume_24h": 339499,
+      "turnover_24h": 0.0025,
+      "change_24h_pct": 0.51,
+      "change_7d_pct": -14.81,
+      "change_30d_pct": -31.16,
+      "relative_30d_vs_sol_pct": -0.25,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.816,
+      "legs": {
+        "relative_strength": -0.01,
+        "trend": 0,
+        "liquidity": 0.05,
+        "value": 0.783
+      },
+      "score": 56.2,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 28,
+      "id": "basic-attention-token",
+      "symbol": "bat",
+      "name": "Basic Attention",
+      "price": 0.062603,
+      "market_cap": 93640555,
+      "market_cap_rank": 232,
+      "volume_24h": 10216770,
+      "turnover_24h": 0.1091,
+      "change_24h_pct": 5.42,
+      "change_7d_pct": -14.36,
+      "change_30d_pct": -49.42,
+      "relative_30d_vs_sol_pct": -18.51,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.997,
+      "legs": {
+        "relative_strength": -0.629,
+        "trend": 0,
+        "liquidity": 0.975,
+        "value": 0.93
+      },
+      "score": 55.7,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 29,
+      "id": "lombard-staked-btc",
+      "symbol": "lbtc",
+      "name": "Lombard BTC",
+      "price": 47756,
+      "market_cap": 217623821,
+      "market_cap_rank": null,
+      "volume_24h": 3370454,
+      "turnover_24h": 0.0155,
+      "change_24h_pct": 6.05,
+      "change_7d_pct": -19.68,
+      "change_30d_pct": -37.22,
+      "relative_30d_vs_sol_pct": -6.31,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": -0.247,
+        "trend": 0,
+        "liquidity": 0.3,
+        "value": 0.931
+      },
+      "score": 55.7,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 30,
+      "id": "strategy-pp-variable-xstock",
+      "symbol": "strcx",
+      "name": "Strategy PP Variable xStock",
+      "price": 90.14,
+      "market_cap": 96124237,
+      "market_cap_rank": 229,
+      "volume_24h": 198068,
+      "turnover_24h": 0.0021,
+      "change_24h_pct": 3.15,
+      "change_7d_pct": -8.62,
+      "change_30d_pct": -17.53,
+      "relative_30d_vs_sol_pct": 13.38,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.357,
+      "legs": {
+        "relative_strength": 0.489,
+        "trend": 0,
+        "liquidity": 0.041,
+        "value": -0.444
+      },
+      "score": 55.6,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 31,
+      "id": "solana",
+      "symbol": "sol",
+      "name": "Solana",
+      "price": 62.07,
+      "market_cap": 36841907827,
+      "market_cap_rank": 7,
+      "volume_24h": 4228900511,
+      "turnover_24h": 0.1148,
+      "change_24h_pct": 3.22,
+      "change_7d_pct": -12.69,
+      "change_30d_pct": -30.91,
+      "relative_30d_vs_sol_pct": 0,
+      "trend_vs_sma30_pct": -14.58,
+      "circulating_ratio": 0.929,
+      "legs": {
+        "relative_strength": 0,
+        "trend": -0.75,
+        "liquidity": 0.98,
+        "value": 0.892
+      },
+      "score": 55.2,
+      "signal": "watch",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 32,
+      "id": "grass",
+      "symbol": "grass",
+      "name": "Grass",
+      "price": 0.270108,
+      "market_cap": 198117738,
+      "market_cap_rank": 146,
+      "volume_24h": 16060269,
+      "turnover_24h": 0.0811,
+      "change_24h_pct": 8.44,
+      "change_7d_pct": -22.31,
+      "change_30d_pct": -45.62,
+      "relative_30d_vs_sol_pct": -14.72,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.734,
+      "legs": {
+        "relative_strength": -0.529,
+        "trend": 0,
+        "liquidity": 0.925,
+        "value": 0.653
+      },
+      "score": 54.9,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH",
+        "falling fast (7d < -20%)"
+      ]
+    },
+    {
+      "rank": 33,
+      "id": "meteora",
+      "symbol": "met",
+      "name": "Meteora",
+      "price": 0.167247,
+      "market_cap": 95705793,
+      "market_cap_rank": 230,
+      "volume_24h": 22580170,
+      "turnover_24h": 0.2359,
+      "change_24h_pct": 4.48,
+      "change_7d_pct": 6.23,
+      "change_30d_pct": -43.88,
+      "relative_30d_vs_sol_pct": -12.97,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.574,
+      "legs": {
+        "relative_strength": -0.477,
+        "trend": 0,
+        "liquidity": 1,
+        "value": 0.24
+      },
+      "score": 53.5,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 34,
+      "id": "ignition-fbtc",
+      "symbol": "fbtc",
+      "name": "Function FBTC",
+      "price": 47625,
+      "market_cap": 389474748,
+      "market_cap_rank": null,
+      "volume_24h": 1155036,
+      "turnover_24h": 0.003,
+      "change_24h_pct": 5.84,
+      "change_7d_pct": -19.62,
+      "change_30d_pct": -37.35,
+      "relative_30d_vs_sol_pct": -6.44,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": -0.252,
+        "trend": 0,
+        "liquidity": 0.059,
+        "value": 0.931
+      },
+      "score": 53.2,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 35,
+      "id": "solv-btc",
+      "symbol": "solvbtc",
+      "name": "Solv Protocol BTC",
+      "price": 47412,
+      "market_cap": 277782579,
+      "market_cap_rank": null,
+      "volume_24h": 404.61,
+      "turnover_24h": 0,
+      "change_24h_pct": 5.75,
+      "change_7d_pct": -19.95,
+      "change_30d_pct": -37.51,
+      "relative_30d_vs_sol_pct": -6.6,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": -0.258,
+        "trend": 0,
+        "liquidity": 0,
+        "value": 0.931
+      },
+      "score": 52.5,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 36,
+      "id": "aave",
+      "symbol": "aave",
+      "name": "Aave",
+      "price": 85.6,
+      "market_cap": 1321790099,
+      "market_cap_rank": 53,
+      "volume_24h": 161280877,
+      "turnover_24h": 0.122,
+      "change_24h_pct": 3.76,
+      "change_7d_pct": -6.98,
+      "change_30d_pct": -35.2,
+      "relative_30d_vs_sol_pct": -4.3,
+      "trend_vs_sma30_pct": -16.07,
+      "circulating_ratio": 0.965,
+      "legs": {
+        "relative_strength": -0.17,
+        "trend": -0.79,
+        "liquidity": 0.985,
+        "value": 0.914
+      },
+      "score": 51.9,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 37,
+      "id": "official-trump",
+      "symbol": "trump",
+      "name": "Official Trump",
+      "price": 0.743423,
+      "market_cap": 225808613,
+      "market_cap_rank": 131,
+      "volume_24h": 81439217,
+      "turnover_24h": 0.3607,
+      "change_24h_pct": 0.8,
+      "change_7d_pct": 6.65,
+      "change_30d_pct": -36.56,
+      "relative_30d_vs_sol_pct": -5.65,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.304,
+      "legs": {
+        "relative_strength": -0.222,
+        "trend": 0,
+        "liquidity": 1,
+        "value": -0.574
+      },
+      "score": 51.8,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 38,
+      "id": "chainlink",
+      "symbol": "link",
+      "name": "Chainlink",
+      "price": 7.62,
+      "market_cap": 5843267257,
+      "market_cap_rank": 17,
+      "volume_24h": 264117901,
+      "turnover_24h": 0.0452,
+      "change_24h_pct": 2.73,
+      "change_7d_pct": -14.99,
+      "change_30d_pct": -29.39,
+      "relative_30d_vs_sol_pct": 1.52,
+      "trend_vs_sma30_pct": -16.3,
+      "circulating_ratio": 0.767,
+      "legs": {
+        "relative_strength": 0.061,
+        "trend": -0.796,
+        "liquidity": 0.718,
+        "value": 0.711
+      },
+      "score": 51.6,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 39,
+      "id": "kamino",
+      "symbol": "kmno",
+      "name": "Kamino",
+      "price": 0.01883824,
+      "market_cap": 115964780,
+      "market_cap_rank": 207,
+      "volume_24h": 5762212,
+      "turnover_24h": 0.0497,
+      "change_24h_pct": -0.76,
+      "change_7d_pct": -17.23,
+      "change_30d_pct": -45.12,
+      "relative_30d_vs_sol_pct": -14.21,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.616,
+      "legs": {
+        "relative_strength": -0.514,
+        "trend": 0,
+        "liquidity": 0.759,
+        "value": 0.368
+      },
+      "score": 51.3,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 40,
+      "id": "render-token",
+      "symbol": "render",
+      "name": "Render",
+      "price": 1.085,
+      "market_cap": 604234699,
+      "market_cap_rank": 84,
+      "volume_24h": 28283021,
+      "turnover_24h": 0.0468,
+      "change_24h_pct": 2.44,
+      "change_7d_pct": -15.49,
+      "change_30d_pct": -30.97,
+      "relative_30d_vs_sol_pct": -0.07,
+      "trend_vs_sma30_pct": -19.37,
+      "circulating_ratio": 0.99,
+      "legs": {
+        "relative_strength": -0.003,
+        "trend": -0.86,
+        "liquidity": 0.733,
+        "value": 0.926
+      },
+      "score": 51.3,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 41,
+      "id": "injective-protocol",
+      "symbol": "inj",
+      "name": "Injective",
+      "price": 5.3,
+      "market_cap": 529255152,
+      "market_cap_rank": 91,
+      "volume_24h": 108358170,
+      "turnover_24h": 0.2047,
+      "change_24h_pct": -0.83,
+      "change_7d_pct": -9.31,
+      "change_30d_pct": -35.14,
+      "relative_30d_vs_sol_pct": -4.23,
+      "trend_vs_sma30_pct": -19.59,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": -0.167,
+        "trend": -0.863,
+        "liquidity": 0.999,
+        "value": 0.931
+      },
+      "score": 51.1,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 42,
+      "id": "jito-staked-sol",
+      "symbol": "jitosol",
+      "name": "Jito Staked SOL",
+      "price": 81.53,
+      "market_cap": 621488923,
+      "market_cap_rank": null,
+      "volume_24h": 17658029,
+      "turnover_24h": 0.0284,
+      "change_24h_pct": 3.24,
+      "change_7d_pct": -12.68,
+      "change_30d_pct": -30.71,
+      "relative_30d_vs_sol_pct": 0.2,
+      "trend_vs_sma30_pct": -14.44,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.008,
+        "trend": -0.745,
+        "liquidity": 0.514,
+        "value": 0.931
+      },
+      "score": 51.1,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 43,
+      "id": "virtual-protocol",
+      "symbol": "virtual",
+      "name": "Virtuals Protocol",
+      "price": 0.271204,
+      "market_cap": 178532207,
+      "market_cap_rank": 154,
+      "volume_24h": 16692809,
+      "turnover_24h": 0.0935,
+      "change_24h_pct": 1.02,
+      "change_7d_pct": -22.05,
+      "change_30d_pct": -52.12,
+      "relative_30d_vs_sol_pct": -21.21,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.658,
+      "legs": {
+        "relative_strength": -0.69,
+        "trend": 0,
+        "liquidity": 0.954,
+        "value": 0.484
+      },
+      "score": 51.1,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH",
+        "falling fast (7d < -20%)"
+      ]
+    },
+    {
+      "rank": 44,
+      "id": "raydium",
+      "symbol": "ray",
+      "name": "Raydium",
+      "price": 1.21,
+      "market_cap": 327682671,
+      "market_cap_rank": 112,
+      "volume_24h": 39800758,
+      "turnover_24h": 0.1215,
+      "change_24h_pct": -0.06,
+      "change_7d_pct": -6.96,
+      "change_30d_pct": -30.82,
+      "relative_30d_vs_sol_pct": 0.09,
+      "trend_vs_sma30_pct": -12.5,
+      "circulating_ratio": 0.486,
+      "legs": {
+        "relative_strength": 0.003,
+        "trend": -0.682,
+        "liquidity": 0.985,
+        "value": -0.045
+      },
+      "score": 49.3,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 45,
+      "id": "zama",
+      "symbol": "zama",
+      "name": "Zama",
+      "price": 0.04620668,
+      "market_cap": 113018699,
+      "market_cap_rank": 212,
+      "volume_24h": 3940255,
+      "turnover_24h": 0.0349,
+      "change_24h_pct": -1.78,
+      "change_7d_pct": -12.13,
+      "change_30d_pct": -33.06,
+      "relative_30d_vs_sol_pct": -2.15,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.214,
+      "legs": {
+        "relative_strength": -0.086,
+        "trend": 0,
+        "liquidity": 0.603,
+        "value": -0.741
+      },
+      "score": 49,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 46,
+      "id": "backpack",
+      "symbol": "bp",
+      "name": "Backpack",
+      "price": 0.643441,
+      "market_cap": 160869713,
+      "market_cap_rank": 164,
+      "volume_24h": 3095925,
+      "turnover_24h": 0.0192,
+      "change_24h_pct": 2.06,
+      "change_7d_pct": -10.17,
+      "change_30d_pct": -30.68,
+      "relative_30d_vs_sol_pct": 0.23,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.25,
+      "legs": {
+        "relative_strength": 0.009,
+        "trend": 0,
+        "liquidity": 0.367,
+        "value": -0.682
+      },
+      "score": 48.7,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 47,
+      "id": "microstrategy-xstock",
+      "symbol": "mstrx",
+      "name": "MicroStrategy xStock",
+      "price": 66.03,
+      "market_cap": 81208395,
+      "market_cap_rank": 257,
+      "volume_24h": 5974336,
+      "turnover_24h": 0.0736,
+      "change_24h_pct": 9.15,
+      "change_7d_pct": -17.32,
+      "change_30d_pct": -48.92,
+      "relative_30d_vs_sol_pct": -18.01,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.507,
+      "legs": {
+        "relative_strength": -0.617,
+        "trend": 0,
+        "liquidity": 0.9,
+        "value": 0.023
+      },
+      "score": 48.4,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 48,
+      "id": "instadapp",
+      "symbol": "fluid",
+      "name": "Fluid",
+      "price": 1.085,
+      "market_cap": 90841189,
+      "market_cap_rank": 238,
+      "volume_24h": 2075575,
+      "turnover_24h": 0.0228,
+      "change_24h_pct": 7.19,
+      "change_7d_pct": -29.68,
+      "change_30d_pct": -52.66,
+      "relative_30d_vs_sol_pct": -21.75,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.837,
+      "legs": {
+        "relative_strength": -0.701,
+        "trend": 0,
+        "liquidity": 0.428,
+        "value": 0.809
+      },
+      "score": 48.1,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH",
+        "falling fast (7d < -20%)"
+      ]
+    },
+    {
+      "rank": 49,
+      "id": "pyth-network",
+      "symbol": "pyth",
+      "name": "Pyth Network",
+      "price": 0.04198939,
+      "market_cap": 330506244,
+      "market_cap_rank": 110,
+      "volume_24h": 17073596,
+      "turnover_24h": 0.0517,
+      "change_24h_pct": 1.51,
+      "change_7d_pct": -6.32,
+      "change_30d_pct": -35.08,
+      "relative_30d_vs_sol_pct": -4.17,
+      "trend_vs_sma30_pct": -19.18,
+      "circulating_ratio": 0.787,
+      "legs": {
+        "relative_strength": -0.165,
+        "trend": -0.856,
+        "liquidity": 0.775,
+        "value": 0.744
+      },
+      "score": 47.6,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 50,
+      "id": "collector-crypt",
+      "symbol": "cards",
+      "name": "Collector Crypt",
+      "price": 0.138086,
+      "market_cap": 123823234,
+      "market_cap_rank": 193,
+      "volume_24h": 3097760,
+      "turnover_24h": 0.025,
+      "change_24h_pct": 3.8,
+      "change_7d_pct": -14.1,
+      "change_30d_pct": -40.34,
+      "relative_30d_vs_sol_pct": -9.44,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.455,
+      "legs": {
+        "relative_strength": -0.36,
+        "trend": 0,
+        "liquidity": 0.462,
+        "value": -0.15
+      },
+      "score": 47.2,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 51,
+      "id": "binance-staked-sol",
+      "symbol": "bnsol",
+      "name": "Binance Staked SOL",
+      "price": 70.73,
+      "market_cap": 550144193,
+      "market_cap_rank": null,
+      "volume_24h": 1630257,
+      "turnover_24h": 0.003,
+      "change_24h_pct": 3.12,
+      "change_7d_pct": -12.73,
+      "change_30d_pct": -30.77,
+      "relative_30d_vs_sol_pct": 0.14,
+      "trend_vs_sma30_pct": -14.61,
+      "circulating_ratio": 1,
+      "legs": {
+        "relative_strength": 0.006,
+        "trend": -0.75,
+        "liquidity": 0.059,
+        "value": 0.931
+      },
+      "score": 46.4,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 52,
+      "id": "ethena",
+      "symbol": "ena",
+      "name": "Ethena",
+      "price": 0.091359,
+      "market_cap": 1241958449,
+      "market_cap_rank": 57,
+      "volume_24h": 160192603,
+      "turnover_24h": 0.129,
+      "change_24h_pct": -0.15,
+      "change_7d_pct": -8.25,
+      "change_30d_pct": -43.55,
+      "relative_30d_vs_sol_pct": -12.64,
+      "trend_vs_sma30_pct": -18.91,
+      "circulating_ratio": 0.906,
+      "legs": {
+        "relative_strength": -0.466,
+        "trend": -0.851,
+        "liquidity": 0.989,
+        "value": 0.875
+      },
+      "score": 45.5,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH"
+      ]
+    },
+    {
+      "rank": 53,
+      "id": "bc-token",
+      "symbol": "bc",
+      "name": "BCGame Coin",
+      "price": 0.02570689,
+      "market_cap": 82540927,
+      "market_cap_rank": 255,
+      "volume_24h": 86717,
+      "turnover_24h": 0.0011,
+      "change_24h_pct": 4.33,
+      "change_7d_pct": -6.58,
+      "change_30d_pct": -32.62,
+      "relative_30d_vs_sol_pct": -1.71,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.341,
+      "legs": {
+        "relative_strength": -0.068,
+        "trend": 0,
+        "liquidity": 0.021,
+        "value": -0.485
+      },
+      "score": 45.4,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": [
+        "thin liquidity"
+      ]
+    },
+    {
+      "rank": 54,
+      "id": "pump-fun",
+      "symbol": "pump",
+      "name": "Pump.fun",
+      "price": 0.00236879,
+      "market_cap": 830269062,
+      "market_cap_rank": 71,
+      "volume_24h": 72204018,
+      "turnover_24h": 0.087,
+      "change_24h_pct": 2.59,
+      "change_7d_pct": -10.57,
+      "change_30d_pct": -39,
+      "relative_30d_vs_sol_pct": -8.1,
+      "trend_vs_sma30_pct": -15.68,
+      "circulating_ratio": 0.428,
+      "legs": {
+        "relative_strength": -0.313,
+        "trend": -0.78,
+        "liquidity": 0.94,
+        "value": -0.235
+      },
+      "score": 40.5,
+      "signal": "neutral",
+      "mint_verified": true,
+      "risk_flags": []
+    },
+    {
+      "rank": 55,
+      "id": "world-liberty-financial",
+      "symbol": "wlfi",
+      "name": "World Liberty Financial",
+      "price": 0.00742573,
+      "market_cap": 198193747,
+      "market_cap_rank": 145,
+      "volume_24h": 42276153,
+      "turnover_24h": 0.2133,
+      "change_24h_pct": 0.1,
+      "change_7d_pct": -46.11,
+      "change_30d_pct": -83.89,
+      "relative_30d_vs_sol_pct": -52.98,
+      "trend_vs_sma30_pct": null,
+      "circulating_ratio": 0.276,
+      "legs": {
+        "relative_strength": -0.972,
+        "trend": 0,
+        "liquidity": 1,
+        "value": -0.633
+      },
+      "score": 38.2,
+      "signal": "avoid",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH",
+        "falling fast (7d < -20%)"
+      ]
+    },
+    {
+      "rank": 56,
+      "id": "jito-governance-token",
+      "symbol": "jto",
+      "name": "Jito",
+      "price": 0.159444,
+      "market_cap": 88030156,
+      "market_cap_rank": 242,
+      "volume_24h": 12429464,
+      "turnover_24h": 0.1412,
+      "change_24h_pct": 0.62,
+      "change_7d_pct": -29.26,
+      "change_30d_pct": -52.88,
+      "relative_30d_vs_sol_pct": -21.97,
+      "trend_vs_sma30_pct": -35.82,
+      "circulating_ratio": 0.552,
+      "legs": {
+        "relative_strength": -0.706,
+        "trend": -0.983,
+        "liquidity": 0.993,
+        "value": 0.173
+      },
+      "score": 34.1,
+      "signal": "avoid",
+      "mint_verified": true,
+      "risk_flags": [
+        ">90% below ATH",
+        "falling fast (7d < -20%)"
+      ]
+    }
+  ]
+}
