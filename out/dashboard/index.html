@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Radar Trader — CoinGecko-powered screener, backtester &amp; sizer</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f9fafb; color: #111827; }
+  header { background: #111827; color: #fff; padding: 28px 24px; }
+  header h1 { margin: 0 0 6px; font-size: 28px; }
+  header p { margin: 4px 0; color: #d1d5db; }
+  main { max-width: 1080px; margin: 0 auto; padding: 24px; }
+  section { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+  h2 { margin: 0 0 4px; font-size: 20px; }
+  .sub { color: #6b7280; margin: 0 0 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+  th { color: #6b7280; font-weight: 600; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .sym { color: #6b7280; font-size: 12px; }
+  .pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+  .pill.strong { background: #dcfce7; color: #166534; }
+  .pill.watch { background: #dbeafe; color: #1e40af; }
+  .pill.neutral { background: #f3f4f6; color: #374151; }
+  .pill.avoid { background: #fee2e2; color: #991b1b; }
+  .pill.skip { background: #f3f4f6; color: #9ca3af; }
+  .flags { color: #b45309; font-size: 12px; }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 12px 0; }
+  .metric { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 12px; }
+  .metric .v { font-size: 22px; font-weight: 800; }
+  .metric .k { color: #6b7280; font-size: 12px; }
+  .good { color: #166534; } .bad { color: #991b1b; }
+  footer { color: #6b7280; font-size: 13px; padding: 0 24px 24px; max-width: 1080px; margin: 0 auto; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Solana Radar Trader</h1>
+  <p>CoinGecko-powered screener, backtester and position sizer for Solana-ecosystem tokens.</p>
+  <p>Snapshot 2026-12-07 · 100 tokens screened · 8 strong · 23 watch · SOL 30d -30.9%</p>
+</header>
+<main>
+  <section id="screen">
+    <h2>Screener — radar-3 scores</h2>
+    <p class="sub">Score 0–100 from relative strength vs SOL (35%), trend vs 30d average (30%), liquidity (20%) and value — circulating ratio (15%). Mint verified onchain via the public Solana RPC. Data: CoinGecko.</p>
+    <p class="sub">Excluded from the ranking (44 of 100): 39 pegged / cash-like asset · 5 wrapped asset. Pegged assets are left out because their "strength vs SOL" is an artefact of the peg, and a token ranks only if it has a Solana mint in its CoinGecko record.</p>
+    <table>
+      <thead><tr><th>#</th><th>Token</th><th class="num">Price</th><th class="num">30d</th><th class="num">vs SOL</th><th class="num">vs SMA30</th><th class="num">Turnover</th><th class="num">Score</th><th>Signal</th><th>Onchain / flags</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td><strong>Starknet</strong> <span class="sym">STRK</span></td>
+        <td class="num">$0.0544</td>
+        <td class="num">+35.3%</td>
+        <td class="num">+66.3%</td>
+        <td class="num">—</td>
+        <td class="num">136.99%</td>
+        <td class="num"><strong>82.8</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified<br><span class="flags">>90% below ATH</span></td>
+      </tr><tr>
+        <td>2</td>
+        <td><strong>PAX Gold</strong> <span class="sym">PAXG</span></td>
+        <td class="num">$3.74K</td>
+        <td class="num">-7.9%</td>
+        <td class="num">+23.0%</td>
+        <td class="num">-0.1%</td>
+        <td class="num">9.53%</td>
+        <td class="num"><strong>79.1</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>3</td>
+        <td><strong>Ozapay</strong> <span class="sym">OZA</span></td>
+        <td class="num">$0.0938</td>
+        <td class="num">+63.2%</td>
+        <td class="num">+94.1%</td>
+        <td class="num">—</td>
+        <td class="num">0.00%</td>
+        <td class="num"><strong>74.1</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity</span></td>
+      </tr><tr>
+        <td>4</td>
+        <td><strong>Tether Gold Tokens</strong> <span class="sym">XAUT0</span></td>
+        <td class="num">$3.74K</td>
+        <td class="num">-7.7%</td>
+        <td class="num">+23.2%</td>
+        <td class="num">—</td>
+        <td class="num">2.31%</td>
+        <td class="num"><strong>74.1</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>5</td>
+        <td><strong>deBridge</strong> <span class="sym">DBR</span></td>
+        <td class="num">$0.0134</td>
+        <td class="num">+2.6%</td>
+        <td class="num">+33.5%</td>
+        <td class="num">—</td>
+        <td class="num">1.00%</td>
+        <td class="num"><strong>70.8</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity</span></td>
+      </tr><tr>
+        <td>6</td>
+        <td><strong>DFDV Staked SOL</strong> <span class="sym">DFDVSOL</span></td>
+        <td class="num">$116.55</td>
+        <td class="num">-4.8%</td>
+        <td class="num">+26.1%</td>
+        <td class="num">—</td>
+        <td class="num">0.00%</td>
+        <td class="num"><strong>70.6</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity, >90% below ATH</span></td>
+      </tr><tr>
+        <td>7</td>
+        <td><strong>Drift Staked SOL</strong> <span class="sym">DSOL</span></td>
+        <td class="num">$128.92</td>
+        <td class="num">-4.7%</td>
+        <td class="num">+26.2%</td>
+        <td class="num">—</td>
+        <td class="num">0.00%</td>
+        <td class="num"><strong>70.6</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity, >90% below ATH</span></td>
+      </tr><tr>
+        <td>8</td>
+        <td><strong>Zebec Network</strong> <span class="sym">ZBCN</span></td>
+        <td class="num">$0.00141</td>
+        <td class="num">-23.5%</td>
+        <td class="num">+7.4%</td>
+        <td class="num">—</td>
+        <td class="num">5.68%</td>
+        <td class="num"><strong>70.2</strong></td>
+        <td><span class="pill strong">strong</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>9</td>
+        <td><strong>SP500 xStock</strong> <span class="sym">SPYX</span></td>
+        <td class="num">$727.23</td>
+        <td class="num">-1.9%</td>
+        <td class="num">+29.0%</td>
+        <td class="num">—</td>
+        <td class="num">5.50%</td>
+        <td class="num"><strong>69.6</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>10</td>
+        <td><strong>SOON</strong> <span class="sym">SOON</span></td>
+        <td class="num">$0.2205</td>
+        <td class="num">-16.9%</td>
+        <td class="num">+14.1%</td>
+        <td class="num">—</td>
+        <td class="num">3.40%</td>
+        <td class="num"><strong>68.1</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">>90% below ATH</span></td>
+      </tr><tr>
+        <td>11</td>
+        <td><strong>PancakeSwap</strong> <span class="sym">CAKE</span></td>
+        <td class="num">$1.34</td>
+        <td class="num">-29.5%</td>
+        <td class="num">+1.4%</td>
+        <td class="num">—</td>
+        <td class="num">9.22%</td>
+        <td class="num"><strong>67.3</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">>90% below ATH</span></td>
+      </tr><tr>
+        <td>12</td>
+        <td><strong>dogwifhat</strong> <span class="sym">WIF</span></td>
+        <td class="num">$0.1256</td>
+        <td class="num">-21.9%</td>
+        <td class="num">+8.9%</td>
+        <td class="num">-7.6%</td>
+        <td class="num">29.99%</td>
+        <td class="num"><strong>66</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">>90% below ATH</span></td>
+      </tr><tr>
+        <td>13</td>
+        <td><strong>SwissBorg</strong> <span class="sym">BORG</span></td>
+        <td class="num">$0.1193</td>
+        <td class="num">-20.0%</td>
+        <td class="num">+10.9%</td>
+        <td class="num">—</td>
+        <td class="num">0.17%</td>
+        <td class="num"><strong>64.5</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity, >90% below ATH</span></td>
+      </tr><tr>
+        <td>14</td>
+        <td><strong>Olympus</strong> <span class="sym">OHM</span></td>
+        <td class="num">$14.23</td>
+        <td class="num">-17.3%</td>
+        <td class="num">+13.6%</td>
+        <td class="num">—</td>
+        <td class="num">0.15%</td>
+        <td class="num"><strong>64.1</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity, >90% below ATH</span></td>
+      </tr><tr>
+        <td>15</td>
+        <td><strong>SPX6900</strong> <span class="sym">SPX</span></td>
+        <td class="num">$0.2646</td>
+        <td class="num">-26.7%</td>
+        <td class="num">+4.2%</td>
+        <td class="num">—</td>
+        <td class="num">2.16%</td>
+        <td class="num"><strong>64</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>16</td>
+        <td><strong>tBTC</strong> <span class="sym">TBTC</span></td>
+        <td class="num">$47.64K</td>
+        <td class="num">-37.1%</td>
+        <td class="num">-6.2%</td>
+        <td class="num">—</td>
+        <td class="num">6.37%</td>
+        <td class="num"><strong>61.3</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>17</td>
+        <td><strong>Jupiter</strong> <span class="sym">JUP</span></td>
+        <td class="num">$0.2132</td>
+        <td class="num">-11.5%</td>
+        <td class="num">+19.4%</td>
+        <td class="num">-10.6%</td>
+        <td class="num">7.30%</td>
+        <td class="num"><strong>60.9</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>18</td>
+        <td><strong>NVIDIA xStock</strong> <span class="sym">NVDAX</span></td>
+        <td class="num">$133.46</td>
+        <td class="num">-29.0%</td>
+        <td class="num">+1.9%</td>
+        <td class="num">—</td>
+        <td class="num">11.66%</td>
+        <td class="num"><strong>60.8</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>19</td>
+        <td><strong>Marinade Staked SOL</strong> <span class="sym">MSOL</span></td>
+        <td class="num">$88.01</td>
+        <td class="num">-30.7%</td>
+        <td class="num">+0.2%</td>
+        <td class="num">—</td>
+        <td class="num">1.37%</td>
+        <td class="num"><strong>59.8</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified</td>
+      </tr><tr>
+        <td>20</td>
+        <td><strong>Jupiter Staked SOL</strong> <span class="sym">JUPSOL</span></td>
+        <td class="num">$75.87</td>
+        <td class="num">-30.6%</td>
+        <td class="num">+0.3%</td>
+        <td class="num">—</td>
+        <td class="num">0.83%</td>
+        <td class="num"><strong>58.8</strong></td>
+        <td><span class="pill watch">watch</span></td>
+        <td>✓ verified<br><span class="flags">thin liquidity</span></td>
+      </tr></tbody>
+    </table>
+  </section>
+
+  <section id="backtest">
+    <h2>Backtest — weekly top-5 rotation, 2026-06-11 → 2026-12-07</h2>
+    <p class="sub">Rules: hold the top 5 scored tokens, equal weight, weekly rebalance; 15% stop-loss; 8% portfolio drawdown brake; 0.30% fee per trade. Benchmark: buy &amp; hold SOL. No leverage, no shorting.</p>
+    <div class="metrics">
+      <div class="metric"><div class="v good">+67.3%</div><div class="k">Strategy total return</div></div>
+      <div class="metric"><div class="v bad">-1.9%</div><div class="k">Buy &amp; hold SOL</div></div>
+      <div class="metric"><div class="v">$16,731.54</div><div class="k">Final equity ($10,000 start)</div></div>
+      <div class="metric"><div class="v">+23.9%</div><div class="k">Max drawdown</div></div>
+      <div class="metric"><div class="v">2.23</div><div class="k">Sharpe (daily, annualised)</div></div>
+      <div class="metric"><div class="v">56</div><div class="k">Trades (3 stops, 20 brake exits)</div></div>
+    </div>
+    <svg viewBox="0 0 760 260" width="100%" role="img" aria-label="Equity curve, strategy vs buy and hold SOL">
+    <line x1="48" y1="236" x2="748" y2="236" stroke="#e5e7eb"/><text x="42" y="240" text-anchor="end" font-size="11" fill="#6b7280">90%</text><line x1="48" y1="179.99999999999997" x2="748" y2="179.99999999999997" stroke="#e5e7eb"/><text x="42" y="183.99999999999997" text-anchor="end" font-size="11" fill="#6b7280">119%</text><line x1="48" y1="124" x2="748" y2="124" stroke="#e5e7eb"/><text x="42" y="128" text-anchor="end" font-size="11" fill="#6b7280">149%</text><line x1="48" y1="68.00000000000003" x2="748" y2="68.00000000000003" stroke="#e5e7eb"/><text x="42" y="72.00000000000003" text-anchor="end" font-size="11" fill="#6b7280">179%</text><line x1="48" y1="12" x2="748" y2="12" stroke="#e5e7eb"/><text x="42" y="16" text-anchor="end" font-size="11" fill="#6b7280">209%</text>
+    <path d="M48.0,216.4 L51.9,205.6 L55.8,205.7 L59.7,199.5 L63.6,192.5 L67.6,184.4 L71.5,185.9 L75.4,190.2 L79.3,197.2 L83.2,197.1 L87.1,186.7 L91.0,188.9 L94.9,190.6 L98.8,197.3 L102.7,202.2 L106.7,203.2 L110.6,190.7 L114.5,194.9 L118.4,192.4 L122.3,181.2 L126.2,185.6 L130.1,174.3 L134.0,164.6 L137.9,159.6 L141.9,161.4 L145.8,161.9 L149.7,160.8 L153.6,164.7 L157.5,173.0 L161.4,172.4 L165.3,172.2 L169.2,176.2 L173.1,175.7 L177.1,181.5 L181.0,173.0 L184.9,174.6 L188.8,180.5 L192.7,181.3 L196.6,179.9 L200.5,177.4 L204.4,173.1 L208.3,172.1 L212.2,172.6 L216.2,178.8 L220.1,184.5 L224.0,182.8 L227.9,176.3 L231.8,183.8 L235.7,184.9 L239.6,185.4 L243.5,182.9 L247.4,187.8 L251.4,190.5 L255.3,185.6 L259.2,185.8 L263.1,185.1 L267.0,184.3 L270.9,188.3 L274.8,185.4 L278.7,178.4 L282.6,177.7 L286.5,178.5 L290.5,177.7 L294.4,179.6 L298.3,177.7 L302.2,180.3 L306.1,180.5 L310.0,182.6 L313.9,178.4 L317.8,175.3 L321.7,150.6 L325.7,143.7 L329.6,125.8 L333.5,125.2 L337.4,120.7 L341.3,110.4 L345.2,117.2 L349.1,101.0 L353.0,79.8 L356.9,94.8 L360.8,90.4 L364.8,102.1 L368.7,98.1 L372.6,107.2 L376.5,105.9 L380.4,95.3 L384.3,101.3 L388.2,97.7 L392.1,87.8 L396.0,95.9 L400.0,97.1 L403.9,102.4 L407.8,111.1 L411.7,99.9 L415.6,101.9 L419.5,109.1 L423.4,99.6 L427.3,116.3 L431.2,111.4 L435.2,102.4 L439.1,69.3 L443.0,74.4 L446.9,73.9 L450.8,51.0 L454.7,52.1 L458.6,62.6 L462.5,56.6 L466.4,41.5 L470.3,43.6 L474.3,41.9 L478.2,51.2 L482.1,50.4 L486.0,53.5 L489.9,52.5 L493.8,51.9 L497.7,48.9 L501.6,43.2 L505.5,45.4 L509.5,45.7 L513.4,58.9 L517.3,78.8 L521.2,80.1 L525.1,77.4 L529.0,73.6 L532.9,90.3 L536.8,87.0 L540.7,94.6 L544.6,91.2 L548.6,94.2 L552.5,97.1 L556.4,95.2 L560.3,92.3 L564.2,88.1 L568.1,86.5 L572.0,96.5 L575.9,98.9 L579.8,100.3 L583.8,103.4 L587.7,104.8 L591.6,103.5 L595.5,100.2 L599.4,120.5 L603.3,118.2 L607.2,120.7 L611.1,123.5 L615.0,131.3 L618.9,128.5 L622.9,120.4 L626.8,139.0 L630.7,136.6 L634.6,137.6 L638.5,147.4 L642.4,146.8 L646.3,156.7 L650.2,156.8 L654.1,161.6 L658.1,171.6 L662.0,195.4 L665.9,188.1 L669.8,191.6 L673.7,180.9 L677.6,185.6 L681.5,187.0 L685.4,199.8 L689.3,195.5 L693.3,194.3 L697.2,190.2 L701.1,197.3 L705.0,195.0 L708.9,193.3 L712.8,191.4 L716.7,194.8 L720.6,192.2 L724.5,188.8 L728.4,189.0 L732.4,194.8 L736.3,199.7 L740.2,233.1 L744.1,236.0 L748.0,219.9" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M48.0,216.4 L51.9,216.4 L55.8,216.4 L59.7,216.4 L63.6,216.4 L67.6,216.4 L71.5,216.4 L75.4,216.4 L79.3,216.4 L83.2,216.4 L87.1,216.4 L91.0,216.4 L94.9,216.4 L98.8,216.4 L102.7,216.4 L106.7,216.4 L110.6,216.4 L114.5,216.4 L118.4,216.4 L122.3,216.4 L126.2,216.4 L130.1,216.4 L134.0,216.4 L137.9,216.4 L141.9,216.4 L145.8,216.4 L149.7,216.4 L153.6,216.4 L157.5,216.4 L161.4,216.4 L165.3,216.4 L169.2,216.4 L173.1,216.4 L177.1,216.4 L181.0,216.4 L184.9,216.9 L188.8,218.5 L192.7,222.2 L196.6,220.9 L200.5,213.2 L204.4,211.6 L208.3,209.6 L212.2,210.2 L216.2,216.6 L220.1,220.3 L224.0,222.5 L227.9,209.9 L231.8,211.6 L235.7,216.3 L239.6,222.1 L243.5,216.9 L247.4,219.8 L251.4,220.9 L255.3,218.6 L259.2,218.5 L263.1,212.7 L267.0,211.6 L270.9,212.7 L274.8,214.1 L278.7,208.8 L282.6,203.6 L286.5,201.1 L290.5,200.6 L294.4,200.8 L298.3,196.9 L302.2,198.3 L306.1,198.3 L310.0,201.2 L313.9,197.5 L317.8,190.3 L321.7,180.0 L325.7,154.9 L329.6,135.3 L333.5,113.7 L337.4,106.8 L341.3,116.5 L345.2,126.5 L349.1,113.6 L353.0,99.4 L356.9,113.5 L360.8,104.0 L364.8,126.3 L368.7,126.3 L372.6,126.3 L376.5,126.3 L380.4,126.3 L384.3,126.3 L388.2,126.3 L392.1,127.2 L396.0,134.8 L400.0,141.7 L403.9,153.5 L407.8,153.5 L411.7,153.5 L415.6,153.5 L419.5,153.5 L423.4,153.5 L427.3,153.5 L431.2,154.2 L435.2,138.0 L439.1,109.8 L443.0,81.1 L446.9,75.0 L450.8,70.8 L454.7,64.0 L458.6,78.9 L462.5,59.3 L466.4,25.9 L470.3,22.4 L474.3,12.0 L478.2,35.1 L482.1,31.3 L486.0,31.4 L489.9,37.8 L493.8,35.5 L497.7,27.9 L501.6,27.1 L505.5,17.6 L509.5,21.3 L513.4,34.6 L517.3,50.2 L521.2,50.2 L525.1,50.2 L529.0,50.2 L532.9,50.2 L536.8,50.2 L540.7,50.2 L544.6,51.3 L548.6,57.4 L552.5,71.6 L556.4,76.5 L560.3,77.7 L564.2,66.4 L568.1,64.0 L572.0,83.1 L575.9,83.1 L579.8,83.1 L583.8,83.1 L587.7,83.1 L591.6,83.1 L595.5,83.1 L599.4,84.1 L603.3,91.7 L607.2,90.8 L611.1,91.1 L615.0,94.1 L618.9,88.5 L622.9,68.7 L626.8,63.5 L630.7,61.0 L634.6,61.6 L638.5,66.9 L642.4,62.7 L646.3,68.5 L650.2,81.3 L654.1,86.5 L658.1,72.9 L662.0,104.5 L665.9,104.5 L669.8,104.5 L673.7,104.5 L677.6,104.5 L681.5,104.5 L685.4,104.5 L689.3,105.4 L693.3,103.4 L697.2,99.4 L701.1,105.9 L705.0,103.5 L708.9,104.7 L712.8,96.8 L716.7,97.0 L720.6,94.1 L724.5,100.1 L728.4,102.0 L732.4,98.5 L736.3,91.6 L740.2,88.4 L744.1,88.5 L748.0,90.1" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="748" y="84.09382053478927" text-anchor="end" font-size="12" font-weight="700" fill="#2563eb">Strategy 167%</text>
+    <text x="748" y="235.86172229048" text-anchor="end" font-size="12" fill="#6b7280">Buy &amp; hold SOL 98%</text>
+  </svg>
+    <h3>Recent trades</h3>
+    <table>
+      <thead><tr><th>Date</th><th>Token</th><th>Side</th><th>Reason</th><th class="num">Price</th><th class="num">Cash flow</th></tr></thead>
+      <tbody><tr>
+        <td>2026-12-07</td><td>PAX Gold <span class="sym">PAXG</span></td><td>SELL</td><td>window end</td>
+        <td class="num">$3,742.46</td><td class="num">+$16,731.54</td>
+      </tr><tr>
+        <td>2026-11-22</td><td>PAX Gold <span class="sym">PAXG</span></td><td>BUY</td><td>rebalance top 5</td>
+        <td class="num">$3,549.31</td><td class="num">$-15,963.64</td>
+      </tr><tr>
+        <td>2026-11-15</td><td>Injective <span class="sym">INJ</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$6.812</td><td class="num">+$7,902.99</td>
+      </tr><tr>
+        <td>2026-11-15</td><td>PAX Gold <span class="sym">PAXG</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$3,799.48</td><td class="num">+$8,060.65</td>
+      </tr><tr>
+        <td>2026-10-30</td><td>Injective <span class="sym">INJ</span></td><td>BUY</td><td>rebalance top 5</td>
+        <td class="num">$7.326</td><td class="num">$-8,551.18</td>
+      </tr><tr>
+        <td>2026-10-30</td><td>PAX Gold <span class="sym">PAXG</span></td><td>BUY</td><td>rebalance top 5</td>
+        <td class="num">$4,006.54</td><td class="num">$-8,551.18</td>
+      </tr><tr>
+        <td>2026-10-23</td><td>Aave <span class="sym">AAVE</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$146.59</td><td class="num">+$3,490.37</td>
+      </tr><tr>
+        <td>2026-10-23</td><td>Jupiter <span class="sym">JUP</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$0.312</td><td class="num">+$3,765.41</td>
+      </tr><tr>
+        <td>2026-10-23</td><td>Render <span class="sym">RENDER</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$1.763</td><td class="num">+$3,374.43</td>
+      </tr><tr>
+        <td>2026-10-23</td><td>Injective <span class="sym">INJ</span></td><td>SELL</td><td>drawdown brake -8%</td>
+        <td class="num">$7.902</td><td class="num">+$3,471.77</td>
+      </tr><tr>
+        <td>2026-10-19</td><td>Pyth Network <span class="sym">PYTH</span></td><td>SELL</td><td>stop-loss -15%</td>
+        <td class="num">$0.075</td><td class="num">+$3,000.38</td>
+      </tr><tr>
+        <td>2026-10-16</td><td>Aave <span class="sym">AAVE</span></td><td>BUY</td><td>rebalance top 5</td>
+        <td class="num">$157.431</td><td class="num">$-3,771.09</td>
+      </tr></tbody>
+    </table>
+  </section>
+
+  <section id="sizer">
+    <h2>Position sizer — $10,000 account, 1% risk per trade</h2>
+    <p class="sub">ATR(14) stop at entry − 1.5 × ATR. Size = risk ÷ stop distance, capped at 10% of the account and 5% of 24h volume.</p>
+    <table>
+      <thead><tr><th>Token</th><th class="num">Entry</th><th class="num">Stop</th><th class="num">Stop dist.</th><th class="num">Shares</th><th class="num">Size</th><th class="num">% of account</th><th>Caps hit</th></tr></thead>
+      <tbody><tr>
+        <td><strong>Starknet</strong> <span class="sym">STRK</span></td>
+        <td class="num">$0.05435</td>
+        <td class="num">$0.0410513</td>
+        <td class="num">24.47%</td>
+        <td class="num">7,519.52</td>
+        <td class="num"><strong>$408.69</strong></td>
+        <td class="num">4.09%</td>
+        <td>—</td>
+      </tr><tr>
+        <td><strong>PAX Gold</strong> <span class="sym">PAXG</span></td>
+        <td class="num">$3742.59</td>
+        <td class="num">$3719.31</td>
+        <td class="num">0.62%</td>
+        <td class="num">0.267</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr><tr>
+        <td><strong>Ozapay</strong> <span class="sym">OZA</span></td>
+        <td class="num">$0.093773</td>
+        <td class="num">$0.0880792</td>
+        <td class="num">6.07%</td>
+        <td class="num">1,044.03</td>
+        <td class="num"><strong>$97.9</strong></td>
+        <td class="num">0.98%</td>
+        <td>10% account cap; 5% of 24h volume cap</td>
+      </tr><tr>
+        <td><strong>Tether Gold Tokens</strong> <span class="sym">XAUT0</span></td>
+        <td class="num">$3738.87</td>
+        <td class="num">$3704.09</td>
+        <td class="num">0.93%</td>
+        <td class="num">0.267</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr><tr>
+        <td><strong>deBridge</strong> <span class="sym">DBR</span></td>
+        <td class="num">$0.0134255</td>
+        <td class="num">$0.0131365</td>
+        <td class="num">2.15%</td>
+        <td class="num">74,485.4</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr><tr>
+        <td><strong>Zebec Network</strong> <span class="sym">ZBCN</span></td>
+        <td class="num">$0.00140535</td>
+        <td class="num">$0.00131436</td>
+        <td class="num">6.47%</td>
+        <td class="num">711,567</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr><tr>
+        <td><strong>SP500 xStock</strong> <span class="sym">SPYX</span></td>
+        <td class="num">$727.23</td>
+        <td class="num">$722.751</td>
+        <td class="num">0.62%</td>
+        <td class="num">1.375</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr><tr>
+        <td><strong>SOON</strong> <span class="sym">SOON</span></td>
+        <td class="num">$0.220522</td>
+        <td class="num">$0.212156</td>
+        <td class="num">3.79%</td>
+        <td class="num">4,534.69</td>
+        <td class="num"><strong>$1,000</strong></td>
+        <td class="num">10%</td>
+        <td>10% account cap</td>
+      </tr></tbody>
+    </table>
+  </section>
+
+  <section id="method">
+    <h2>How it works</h2>
+    <p><strong>CoinGecko API:</strong> <code>/coins/markets</code> (Solana-ecosystem universe), <code>/coins/{id}/market_chart</code> (180d history for scores and backtest), <code>/coins/{id}/ohlc</code> (ATR for the sizer), <code>/coins/{id}</code> (Solana mint addresses). No key needed; set <code>COINGECKO_API_KEY</code> to use an Analyst key for higher limits and the onchain endpoints.</p>
+    <p><strong>Solana:</strong> every screened mint is verified onchain through the public Solana RPC (<code>getAccountInfo</code> + <code>getTokenSupply</code>) — a token whose mint does not exist on Solana is flagged, never scored as verified. The universe is Solana-ecosystem tokens only.</p>
+    <p><strong>Risk, stated plainly:</strong> this is a research tool, not financial advice. The backtest is one 180-day window; past rotation returns do not predict the next window. Fees are assumed at 0.30% per trade; real fills on low-liquidity tokens cost more. Never size a position above what you can afford to lose.</p>
+    <p>Data: CoinGecko. Built during the Superteam Earn Long Tail hackathon (1–15 Dec 2026). Run it yourself: <code>npm run all</code> — see the README.</p>
+  </section>
+</main>
+<footer>
+  <p>Solana Radar Trader · MIT licensed · Data: CoinGecko · Solana onchain checks via the public Solana RPC. Not financial advice.</p>
+</footer>
+</body>
+</html>
